@@ -1,0 +1,2366 @@
+Wire List
+
+Force_SB_OFF SB1,SB2,SB3,SB4,SB5,SB7,SB42,SB43,SB44,SB45
+
+<<< Component List >>>
+SW_BLUE_KSC721JLFS              B1             SWI_C&K_KSC721JLFS_BLUE
+SW_BLACK_KSC321JLFS             B2             SWI_C&K_KSC321JLFS_BLACK
+SW-PUSH-CMS_KMR2_BLACK          B3             SWI_C&K_Y78B23110FP__ITT_KMR2
+Capacitor                       C1             C0402
+Capacitor                       C2             C0402
+Capacitor                       C3             C0402
+Capacitor                       C4             C0402
+Capacitor                       C5             C0402
+Capacitor                       C6             C0402
+Capacitor                       C7             C0402
+Capacitor                       C8             C0402
+Capacitor                       C9             C0402
+Capacitor                       C10            C0402
+Capacitor                       C11            C0402
+Capacitor                       C12            C0402
+Capacitor                       C13            C0402
+Capacitor                       C14            C0402
+Capacitor                       C15            C0402
+Capacitor                       C16            C0402
+Capacitor                       C17            C0402
+Capacitor                       C18            C0402
+Capacitor                       C19            C0603
+Capacitor                       C20            C0402
+Capacitor                       C21            C0603
+Capacitor                       C22            C0603
+Capacitor                       C23            C0402
+Capacitor                       C24            C0402
+Capacitor                       C25            C0402
+Capacitor                       C26            C0402
+Capacitor                       C27            C0402
+Capacitor                       C28            C0402
+Capacitor                       C29            C0402
+Capacitor                       C30            C0402
+Capacitor                       C31            C0402
+Capacitor                       C32            C0402
+Capacitor                       C33            C0805
+Capacitor                       C34            C0402
+Capacitor                       C35            C0603
+Capacitor                       C36            C0603
+Capacitor                       C37            C0402
+Capacitor                       C38            C0402
+Capacitor                       C39            C0603
+Capacitor                       C40            C0402
+Capacitor                       C41            C0603
+Capacitor                       C42            C0805
+Capacitor                       C43            C0603
+Capacitor                       C44            C0402
+Capacitor                       C45            C0402
+Capacitor                       C46            C0402
+Capacitor                       C47            C0402
+Capacitor                       C48            C0402
+Capacitor                       C49            C0402
+Capacitor                       C50            C0402
+Capacitor                       C51            C0402
+Capacitor                       C52            C0402
+Capacitor                       C53            C0402
+Capacitor                       C54            C0402
+Capacitor                       C55            C0402
+Capacitor                       C56            C0402
+Capacitor                       C57            C0402
+Capacitor                       C58            C0603
+Capacitor                       C59            C0402
+Capacitor                       C60            C0402
+Capacitor                       C61            C0402
+Capacitor                       C62            C0402
+Capacitor                       C63            C0402
+Capacitor                       C64            C0402
+Capacitor                       C65            C0402
+Capacitor                       C66            C0402
+Capacitor                       C67            C0402
+Capacitor                       C68            C0402
+Capacitor                       C69            C0402
+Capacitor                       C70            C0603
+Capacitor                       C71            C0402
+Capacitor                       C72            C0402
+Capacitor                       C73            C0402
+Capacitor                       C74            C0402
+Capacitor                       C75            C0402
+Capacitor                       C76            C1206_H1P6
+Capacitor                       C77            C0402
+Capacitor                       C78            C0402
+Capacitor                       C79            C0402
+Capacitor                       C80            C0805
+Capacitor                       C81            C0402
+Capacitor                       C82            C0402
+Capacitor                       C83            C0402
+Capacitor                       C84            C0402
+Capacitor                       C85            C0402
+Capacitor                       C86            C0603
+Capacitor                       C87            C0402
+Capacitor                       C88            C0603_H0P8
+USB_TYPE_C_Receptacle           CN1            CON_USB-TYPEC_AMPHENOL_124018
+Jumper_Header 2x1               CN2            CON_SAMTEC_TSW-102-09-X-S
+Jumper_Header 2x1               CN3            CON_SAMTEC_TSW-102-09-X-S
+Header 10x2                     CN4            CON_SAMTEC_FTSH-110-01-L-DV
+Socket 10x1                     CN5            CON_SAMTEC_SSW-110-01-X-S
+Socket 8x1                      CN6            CON_SAMTEC_SSW-108-01-X-S
+Header 19x2                     CN7            CON_SAMTEC_TSW-119-09-X-D
+Socket 6x1                      CN8            CON_SAMTEC_SSW-106-01-X-S
+Socket 8x1                      CN9            CON_SAMTEC_SSW-108-01-X-S
+Header 19x2                     CN10           CON_SAMTEC_TSW-119-09-X-D
+Header 16x2                     CN11           CON_SAMTEC_TSW-116-07-G-D
+Header 16x2                     CN12           CON_SAMTEC_TSW-116-07-G-D
+USB_TYPE_C_Receptacle           CN13           CON_USB-TYPEC_AMPHENOL_124018
+CON_RJ45_KRJ-CB4.2GYZNL         CN14           CON_RJ45_DGKYD_KRJ-CB4.2GYZNL
+Jumper_Header 2x1               CN15           CON_SAMTEC_TSW-102-09-X-S
+Jumper_Header 2x1               CN16           CON_SAMTEC_TSW-102-09-X-S
+Header 4x1                      CN17           CON_SAMTEC_TSW-104-07-G-S
+Header 2x1                      CN18           CON_PHOENIX-CONTACT_1725656
+M2-Generic_Socket-KeyA          CN19           CON_AMPHENOL_MDT-420-A-03001
+Header 2x1                      CN20           CON_SAMTEC_TSW-102-07-G-S
+Header 2x1                      CN21           CON_SAMTEC_TSW-102-07-G-S
+SCHOTTKY_1A_2K                  D1             DIO_SOD323_1A_2K
+SCHOTTKY_1A_2K                  D2             DIO_SOD323_1A_2K
+SCHOTTKY_1A_2K                  D3             DIO_SOD123-FLAT_1A_2K
+ARDUINO POSITION HOLE           H1             PTH_320
+ARDUINO POSITION HOLE           H2             PTH_320
+ARDUINO POSITION HOLE           H3             PTH_320
+STICKER_PRODUCT                 HW1            STICKER_PRODUCT_25X9
+PCB                             HW2            
+SOCKET_LQFP144                  HW3            
+Shunt Black 2.54mm              HW4            
+Shunt Black 2.54mm              HW5            
+M2_POSITION_HOLE                HW6            MISC_REGO_S001_00001_A42_R
+FiducialPad                     HW10           MIRE_PLACE_SMD_0P8MM
+FiducialPad                     HW11           MIRE_PLACE_SMD_0P8MM
+FiducialPad                     HW12           MIRE_PLACE_SMD_0P8MM
+FiducialPad                     HW13           MIRE_PLACE_SMD_0P8MM
+Jumper_Header 4x2 Fitted 1-2    JP1            CON_SAMTEC_TSW-104-07-X-D
+Jumper_Header 2x1               JP2            CON_SAMTEC_TSW-102-07-G-S
+Jumper_Header 2x1               JP3            CON_SAMTEC_TSW-102-07-G-S
+Jumper_Header 3x1               JP4            CON_SAMTEC_TSW-103-07-F-S
+Jumper_Header 2x1               JP5            CON_SAMTEC_TSW-102-07-G-S
+Jumper_Header 3x1               JP6            CON_SAMTEC_TSW-103-07-F-S
+Jumper_Header 2x1               JP7            CON_SAMTEC_TSW-102-07-G-S
+Jumper_Header 2x1               JP8            CON_SAMTEC_TSW-102-07-G-S
+BEAD                            L1             L0603
+744232222                       L2             IND_WURTH_744232222
+LED_green                       LD1            LED_0603_OSRAM_LG-Q396-PS-35_
+LED_red                         LD2            LED_0603_VISHAY_VLMS1300-GS08
+LED_blue                        LD3            LED_0603_SMD-B_BLUE_H0P4
+LED_BICOLOR                     LD4            LED_BI-GR_WE-150141SV73110
+LED_green                       LD5            LED_0603_OSRAM_LG-Q396-PS-35_
+LED_BICOLOR                     LD6            LED_BI-GR_WE-150141SV73110
+LED_green                       LD7            LED_0603_OSRAM_LG-Q396-PS-35_
+link_200                        LNK1           LINK200
+MOSFET_N-CHANNEL                Q1             ICC_SOT23-3L_H1P12
+MOSFET_N-CHANNEL                Q2             ICC_SOT23-3L_H1P12
+MOSFET_N-CHANNEL                Q3             ICC_SOT23-3L_H1P12
+MOSFET_N-CHANNEL                Q4             ICC_SOT23-3L_H1P12
+Resistor                        R1             R0402
+Resistor                        R2             R0402
+Resistor                        R3             R0402
+Resistor                        R4             R0402
+Resistor                        R5             R0402
+Resistor                        R6             R0402
+Resistor                        R7             R0402
+Resistor                        R8             R0402
+Resistor                        R9             R0402
+Resistor                        R10            R0402
+Resistor                        R11            R0402
+Resistor                        R12            R0402
+Resistor                        R13            R0402
+Resistor                        R14            R0402
+Resistor                        R15            R0402
+Resistor                        R16            R0402
+Resistor                        R17            R0402
+Resistor                        R18            R0402
+Resistor                        R19            R0402
+Resistor                        R20            R0402
+Resistor                        R21            R0402
+Resistor                        R22            R0402
+Resistor                        R23            R0402
+Resistor                        R24            R0402
+Resistor                        R25            R0402
+Resistor                        R26            R0402
+Resistor                        R27            R0402
+Resistor                        R28            R0402
+Resistor                        R29            R0402
+Resistor                        R30            R0402
+Resistor                        R31            R0402
+Resistor                        R32            R0402
+Resistor                        R33            R0402
+Resistor                        R34            R0402
+Resistor                        R35            R0402
+Resistor                        R36            R0402
+Resistor                        R37            R0402
+Resistor                        R38            R0402
+Resistor                        R39            R0402
+Resistor                        R40            R0402
+Resistor                        R41            R0402
+Resistor                        R42            R0402
+Resistor                        R43            R0402
+Resistor                        R44            R0402
+Resistor                        R45            R0402
+Resistor                        R46            R0402
+Resistor                        R47            R0402
+Resistor                        R50            R0402
+Resistor                        R51            R0402
+Resistor                        R52            R0402
+Resistor                        R53            R0402
+Resistor                        R54            R0402
+Resistor                        R55            R0402
+Resistor                        R56            R0402
+Resistor                        R57            R0402
+Resistor                        R58            R0402
+Resistor                        R59            R0402
+Resistor                        R60            R0402
+Resistor                        R61            R0402
+Resistor                        R62            R0603
+Resistor                        R63            R0402
+Resistor                        R64            R0402
+Resistor                        R65            R0402
+Resistor                        R66            R0402
+Resistor                        R67            R0402
+Resistor                        R68            R0402
+Resistor                        R69            R0402
+Resistor                        R70            R0402
+Resistor                        R71            R0402
+Resistor                        R72            R0402
+Resistor                        R73            R0402
+Resistor                        R74            R0402
+Resistor                        R75            R0402
+Resistor                        R76            R0402
+Resistor                        R77            R0402
+Resistor                        R78            R0402
+Resistor                        R79            R0402
+Resistor                        R80            R0402
+Resistor                        R81            R0402
+Resistor                        R82            R0402
+Resistor                        R83            R0402
+Resistor                        R84            R0402
+Resistor                        R85            R0402
+Resistor                        R86            R0402
+Resistor                        R87            R0402
+Resistor                        R88            R0402
+Resistor                        R89            R0402
+Resistor                        R90            R0402
+Resistor                        R91            R0402
+Resistor                        R92            R0402
+Resistor                        R93            R0402
+Resistor                        R94            R0603
+Resistor                        R95            R0603
+Resistor                        R96            R0402
+Resistor                        R97            R0402
+Resistor                        R98            R0402
+Resistor                        R99            R0402
+Resistor                        R100           R0402
+Resistor                        R101           R0402
+Resistor                        R102           R0402
+Resistor                        R103           R0402
+Resistor                        R104           R0402
+Resistor                        R105           R0402
+Resistor                        R106           R0402
+Resistor                        R107           R0402
+Resistor                        R108           R0402
+Resistor                        R109           R0402
+Resistor                        R110           R0402
+Resistor                        R111           R0402
+Resistor                        R112           R0402
+Resistor                        R115           R0603
+Resistor                        R116           R0402
+Resistor                        R117           R0402
+SB_ON                           SB1            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB2            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB3            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB4            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB5            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB6            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB7            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB8            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB9            SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB10           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB11           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB12           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB13           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB14           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB15           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB16           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB17           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB18           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB19           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB20           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB21           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB22           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB23           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB24           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB25           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB26           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB27           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB28           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB29           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB30           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB31           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB32           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB33           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB34           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB35           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB36           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB37           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB38           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB39           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB40           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB41           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB42           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB43           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB44           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB45           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB46           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB47           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB48           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB49           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB50           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB51           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB52           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB53           SOLDER-BRIDGE_R0603-0R
+
+SB_ON                           SB54           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB55           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB56           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB57           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB58           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB59           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB60           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB61           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB63           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB64           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB65           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB66           SOLDER-BRIDGE_R0603-0R
+SB_ON                           SB67           SOLDER-BRIDGE_R0603-0R
+
+Test Point                      TP1            TP_SMD_1MM
+Test Point                      TP2            TP_SMD_1MM
+Test Point                      TP3            TP_SMD_1MM
+Test Point                      TP4            TP_SMD_1MM
+Test Point                      TP5            TP_SMD_1MM
+Test_Point_PTH_1mm_2mm          TP7            TP_PTH_1MM_2MM
+Test_Point_PTH_1mm_2mm          TP8            TP_PTH_1MM_2MM
+Test Point                      TP9            TP_SMD_1MM
+STM32C5A3ZGT6                   U1             ICC_LQFP144_20X20_P050_SOCKET
+STLINK-V3EC                     U2             ICC_UFBGA201_176+25_10X10_P06
+ECMF2-40A100N6                  U3             ESD_UQFN-6L_1P45X1P4_P040
+ESD-TRANSIL                     U4             ESD_QFN1610_2N_1K_2A
+ESD-TRANSIL-BIDIR               U6             ESD-BI_ST0201_H0P24
+TPS259535DSG                    U7             ICC_WSON8-EPAD_2X2_P050
+STMPS2151STR                    U8             MOS_SOT23-5L
+ESD-TRANSIL-BIDIR               U9             ESD-BI_ST0201_H0P24
+ST730M33R                       U11            ICC_SOT23-5L_H1P45
+ESD-TRANSIL-BIDIR               U12            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U13            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U14            ESD-BI_ST0201_H0P24
+IC_LD39100PUx                   U15            ICC_DFN6-EPAD_3X3_P095
+LD1117S50TR                     U16            REG_SOT223-TAB
+LAN8742A-CZ-TR                  U17            ICC_VQFN24-EPAD_4X4_P050
+USBLC6-4SC6                     U18            ESD_SOT23-6L
+KMS-1102NL                      U19            TRS_DGKYD_KMS-1102NL
+STEF05SGR                       U20            ICC_TSOT23-8L
+PMD Transceiver IC              U21            ICC_SOIC8_6P20X5P_P127_H1P75
+ECMF2-40A100N6                  U22            ESD_UQFN-6L_1P45X1P4_P040
+ESD-TRANSIL-BIDIR               U23            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U24            ESD-BI_ST0201_H0P24
+ESD-TRANSIL                     U25            ESD_QFN1610_2N_1K_2A
+MCP2562FD                       U26            ICC_SO8_5X4_P127
+ESD-TRANSIL-DUAL-BIDIR          U27            DIO_SOT323
+IC_TJA1027TK                    U28            ICC_DOUBLE-EMPREINTE_SOIC8-NM
+DIO_ESDLIN03-1BWY               U29            DIO_SOT323
+ESD-TRANSIL-BIDIR               U30            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U31            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U32            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U33            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U34            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U35            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U36            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U37            ESD-BI_ST0201_H0P24
+ESD-TRANSIL-BIDIR               U38            ESD-BI_ST0201_H0P24
+XTAL_4_PINS                     X1             CRY_NX2016SA_4P
+XTAL_2_PINS                     X2             CRY_NX1610SE_2P
+XTAL_4_PINS                     X3             CRY_NX1612SA_4P
+XTAL_4_PINS                     X4             CRY_NX2016SA_4P
+
+<<< Wire List >>>
+
+  NODE  REFERENCE  PIN #   PIN NAME       PIN TYPE    PART VALUE
+
+[00389] XSPI1.NCS2
+        CN12       4       4              PASSIVE     Header 16x2
+        SB161      2       2              PASSIVE     SB_ON
+        SB42       1       1              PASSIVE     SB_ON
+        SB43       1       1              PASSIVE     SB_ON
+
+[00388] XSPI1.NCS1
+        CN12       2       2              PASSIVE     Header 16x2
+        CN19       22      XSPI_C\S\1\    PASSIVE     M2-Generic_Socket-KeyA
+        SB154      2       2              PASSIVE     SB_ON
+        SB45       1       1              PASSIVE     SB_ON
+
+[00387] XSPI1.NCLK
+        CN12       10      10             PASSIVE     Header 16x2
+        CN19       43      XSPI_NCLK1     PASSIVE     M2-Generic_Socket-KeyA
+        CN19       73      XSPI_NCLK2     PASSIVE     M2-Generic_Socket-KeyA
+        SB159      1       1              PASSIVE     SB_ON
+
+[00386] XSPI1.IO7
+        CN12       9       9              PASSIVE     Header 16x2
+        CN19       27      XSPI_D7        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       47      XSPI_D15       PASSIVE     M2-Generic_Socket-KeyA
+        SB155      2       2              PASSIVE     SB_ON
+
+[00385] XSPI1.IO6
+        CN12       7       7              PASSIVE     Header 16x2
+        CN19       26      XSPI_D6        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       49      XSPI_D14       PASSIVE     M2-Generic_Socket-KeyA
+        SB156      2       2              PASSIVE     SB_ON
+
+[00384] XSPI1.IO5
+        CN12       5       5              PASSIVE     Header 16x2
+        CN19       28      XSPI_D5        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       53      XSPI_D13       PASSIVE     M2-Generic_Socket-KeyA
+        SB157      2       2              PASSIVE     SB_ON
+
+[00383] XSPI1.IO4
+        CN12       3       3              PASSIVE     Header 16x2
+        CN19       31      XSPI_D4        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       55      XSPI_D12       PASSIVE     M2-Generic_Socket-KeyA
+        SB158      2       2              PASSIVE     SB_ON
+
+[00382] XSPI1.IO3
+        CN11       2       2              PASSIVE     Header 16x2
+        CN19       32      XSPI_D3        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       59      XSPI_D11       PASSIVE     M2-Generic_Socket-KeyA
+        SB163      1       1              PASSIVE     SB_ON
+
+[00381] XSPI1.IO2
+        CN11       4       4              PASSIVE     Header 16x2
+        CN19       34      XSPI_D2        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       61      XSPI_D10       PASSIVE     M2-Generic_Socket-KeyA
+        SB164      1       1              PASSIVE     SB_ON
+
+[00380] XSPI1.IO1
+        CN11       6       6              PASSIVE     Header 16x2
+        CN19       35      XSPI_D1        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       65      XSPI_D9        PASSIVE     M2-Generic_Socket-KeyA
+        SB165      1       1              PASSIVE     SB_ON
+
+[00379] XSPI1.IO0
+        CN11       8       8              PASSIVE     Header 16x2
+        CN19       37      XSPI_D0        PASSIVE     M2-Generic_Socket-KeyA
+        CN19       67      XSPI_D8        PASSIVE     M2-Generic_Socket-KeyA
+        SB166      1       1              PASSIVE     SB_ON
+
+[00378] XSPI1.DQS0
+        CN12       6       6              PASSIVE     Header 16x2
+        CN19       25      XSPI_DQS0      PASSIVE     M2-Generic_Socket-KeyA
+        CN19       56      XSPI_DQS1      PASSIVE     M2-Generic_Socket-KeyA
+        SB160      2       2              PASSIVE     SB_ON
+
+[00377] XSPI1.CLK
+        CN12       8       8              PASSIVE     Header 16x2
+        CN19       41      XSPI_CLK1      PASSIVE     M2-Generic_Socket-KeyA
+        CN19       71      XSPI_CLK2      PASSIVE     M2-Generic_Socket-KeyA
+        SB167      1       1              PASSIVE     SB_ON
+
+[00376] VREFP
+        C38        1       1              PASSIVE     Capacitor
+        C57        2       2              PASSIVE     Capacitor
+        C58        2       2              PASSIVE     Capacitor
+        R62        2       2              PASSIVE     Resistor
+        SB6        1       1              PASSIVE     SB_ON
+        U1         32      VREF+          PASSIVE     STM32C5A3ZGT6
+
+[00375] VIN
+        C42        2       2              PASSIVE     Capacitor
+        CN6        8       8              PASSIVE     Socket 8x1
+        CN7        24      24             PASSIVE     Header 19x2
+        JP4        3       3              PASSIVE     Jumper_Header 3x1
+        U16        3       Vin            PASSIVE     LD1117S50TR
+
+[00374] VDD_MCU
+        C43        2       2              PASSIVE     Capacitor
+        C44        2       2              PASSIVE     Capacitor
+        C45        2       2              PASSIVE     Capacitor
+        C46        2       2              PASSIVE     Capacitor
+        C47        2       2              PASSIVE     Capacitor
+        C49        2       2              PASSIVE     Capacitor
+        C50        2       2              PASSIVE     Capacitor
+        C51        2       2              PASSIVE     Capacitor
+        C52        2       2              PASSIVE     Capacitor
+        C53        2       2              PASSIVE     Capacitor
+        C54        2       2              PASSIVE     Capacitor
+        C55        2       2              PASSIVE     Capacitor
+        JP5        2       NO             PASSIVE     Jumper_Header 2x1
+        R62        1       1              PASSIVE     Resistor
+        R115       2       2              PASSIVE     Resistor
+        U1         17      VDD            PASSIVE     STM32C5A3ZGT6
+        U1         39      VDD            PASSIVE     STM32C5A3ZGT6
+        U1         52      VDD            PASSIVE     STM32C5A3ZGT6
+        U1         62      VDD            PASSIVE     STM32C5A3ZGT6
+        U1         72      VDD            PASSIVE     STM32C5A3ZGT6
+        U1         84      VDD            PASSIVE     STM32C5A3ZGT6
+        U1         95      VDD            PASSIVE     STM32C5A3ZGT6
+        U1         108     VDD            PASSIVE     STM32C5A3ZGT6
+        U1         121     VDD            PASSIVE     STM32C5A3ZGT6
+        U1         131     VDD            PASSIVE     STM32C5A3ZGT6
+        U1         144     VDD            PASSIVE     STM32C5A3ZGT6
+
+[00373] VBUSC
+        C80        1       1              PASSIVE     Capacitor
+        CN13       A4      VBUS1          PASSIVE     USB_TYPE_C_Receptacle
+        CN13       A9      VBUS2          PASSIVE     USB_TYPE_C_Receptacle
+        CN13       B4      VBUS3          PASSIVE     USB_TYPE_C_Receptacle
+        CN13       B9      VBUS4          PASSIVE     USB_TYPE_C_Receptacle
+        SB52       2       2              PASSIVE     SB_ON
+        U20        7       VCC            PASSIVE     STEF05SGR
+        U20        8       VCC            PASSIVE     STEF05SGR
+        U25        1       IO1            PASSIVE     ESD-TRANSIL
+
+[00372] VBUS_STLK
+        C11        1       1              PASSIVE     Capacitor
+        C19        2       2              PASSIVE     Capacitor
+        C24        2       2              PASSIVE     Capacitor
+        CN1        A4      VBUS1          PASSIVE     USB_TYPE_C_Receptacle
+        CN1        A9      VBUS2          PASSIVE     USB_TYPE_C_Receptacle
+        CN1        B4      VBUS3          PASSIVE     USB_TYPE_C_Receptacle
+        CN1        B9      VBUS4          PASSIVE     USB_TYPE_C_Receptacle
+        D1         1       A              PASSIVE     SCHOTTKY_1A_2K
+        U4         1       IO1            PASSIVE     ESD-TRANSIL
+        U7         3       IN             PASSIVE     TPS259535DSG
+        U7         4       IN             PASSIVE     TPS259535DSG
+        U8         5       IN             PASSIVE     STMPS2151STR
+
+[00371] VBUS_DETECT
+        C81        2       2              PASSIVE     Capacitor
+        R101       1       1              PASSIVE     Resistor
+        R102       2       2              PASSIVE     Resistor
+        SB29       1       1              PASSIVE     SB_ON
+
+[00370] VBAT_LIN
+        C86        2       2              PASSIVE     Capacitor
+        C88        2       2              PASSIVE     Capacitor
+        CN21       2       2              PASSIVE     Header 2x1
+        D3         1       A              PASSIVE     SCHOTTKY_1A_2K
+        JP4        2       2              PASSIVE     Jumper_Header 3x1
+        U28        7       VBAT           POWER       IC_TJA1027TK
+
+[00369] USB_P
+        CN10       12      12             PASSIVE     Header 19x2
+        SB9        2       2              PASSIVE     SB_ON
+
+[00368] USB_N
+        CN10       14      14             PASSIVE     Header 19x2
+        SB10       2       2              PASSIVE     SB_ON
+
+[00367] USB_FS_P
+        SB9        1       1              PASSIVE     SB_ON
+        U1         104     PA12           PASSIVE     STM32C5A3ZGT6
+        U22        6       D+ ic          PASSIVE     ECMF2-40A100N6
+
+[00366] USB_FS_N
+        SB10       1       1              PASSIVE     SB_ON
+        U1         103     PA11           PASSIVE     STM32C5A3ZGT6
+        U22        5       D- ic          PASSIVE     ECMF2-40A100N6
+
+[00365] USB_FS_CN_P
+        CN13       A6      D+1            PASSIVE     USB_TYPE_C_Receptacle
+        CN13       B6      D+2            PASSIVE     USB_TYPE_C_Receptacle
+        U22        1       D+ con         PASSIVE     ECMF2-40A100N6
+
+[00364] USB_FS_CN_N
+        CN13       A7      D-1            PASSIVE     USB_TYPE_C_Receptacle
+        CN13       B7      D-2            PASSIVE     USB_TYPE_C_Receptacle
+        U22        2       D- con         PASSIVE     ECMF2-40A100N6
+
+[00363] TX_P
+        CN14       1       TX+            PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        U19        16      TX+            PASSIVE     KMS-1102NL
+
+[00362] TX_N
+        CN14       2       TX-            PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        U19        14      TX-            PASSIVE     KMS-1102NL
+
+[00361] TRACED3
+        CN4        20      20             PASSIVE     Header 10x2
+        R43        1       1              PASSIVE     Resistor
+        U38        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00360] TRACED2
+        CN4        18      18             PASSIVE     Header 10x2
+        R42        1       1              PASSIVE     Resistor
+        U37        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00359] TRACED1
+        CN4        16      16             PASSIVE     Header 10x2
+        R39        1       1              PASSIVE     Resistor
+        U36        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00358] TRACED0
+        CN4        14      14             PASSIVE     Header 10x2
+        R30        1       1              PASSIVE     Resistor
+        U35        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00357] TRACECLK
+        CN4        12      12             PASSIVE     Header 10x2
+        R27        1       1              PASSIVE     Resistor
+        U34        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00356] TRACE.D3
+        R43        2       2              PASSIVE     Resistor
+        SB21       2       2              PASSIVE     SB_ON
+        U1         5       PE6            PASSIVE     STM32C5A3ZGT6
+
+[00355] TRACE.D2
+        R42        2       2              PASSIVE     Resistor
+        SB20       2       2              PASSIVE     SB_ON
+        U1         4       PE5            PASSIVE     STM32C5A3ZGT6
+
+[00354] TRACE.D1
+        R39        2       2              PASSIVE     Resistor
+        SB19       2       2              PASSIVE     SB_ON
+        U1         3       PE4            PASSIVE     STM32C5A3ZGT6
+
+[00353] TRACE.D0
+        R30        2       2              PASSIVE     Resistor
+        SB18       2       2              PASSIVE     SB_ON
+        U1         2       PE3            PASSIVE     STM32C5A3ZGT6
+
+[00352] TRACE.CLK
+        R27        2       2              PASSIVE     Resistor
+        SB17       1       1              PASSIVE     SB_ON
+        U1         1       PE2            PASSIVE     STM32C5A3ZGT6
+
+[00351] TD_P
+        R84        1       1              PASSIVE     Resistor
+        U17        21      TXP            PASSIVE     LAN8742A-CZ-TR
+        U18        4       I/O3           PASSIVE     USBLC6-4SC6
+        U19        1       TD+            PASSIVE     KMS-1102NL
+
+[00350] TD_N
+        R83        1       1              PASSIVE     Resistor
+        U17        20      TXN            PASSIVE     LAN8742A-CZ-TR
+        U18        3       I/O2           PASSIVE     USBLC6-4SC6
+        U19        3       TD-            PASSIVE     KMS-1102NL
+
+[00349] T_VCC_AIN
+        R31        1       1              PASSIVE     Resistor
+        R32        1       1              PASSIVE     Resistor
+        U2         N3      T_VCC AIN/PA0  PASSIVE     STLINK-V3EC
+
+[00348] T_VCC
+        LNK1       2       2              PASSIVE     link_200
+        R32        2       2              PASSIVE     Resistor
+
+[00347] T_SWO
+        R24        1       1              PASSIVE     Resistor
+        U2         A6      T_JTDO/PB5     PASSIVE     STLINK-V3EC
+        U2         D12     T_SWO/PD2      PASSIVE     STLINK-V3EC
+
+[00346] T_SWDIO
+        R41        1       1              PASSIVE     Resistor
+        U2         L2      T_JTMS/T_SWDIO_PASSIVE     STLINK-V3EC
+        U2         N12     T_SWDIO_IN/PH7 PASSIVE     STLINK-V3EC
+
+[00345] T_SWCLK
+        R15        1       1              PASSIVE     Resistor
+        U2         A10     T_JRCLK/PB3    PASSIVE     STLINK-V3EC
+        U2         M6      T_JCLK_OUT/PB2 PASSIVE     STLINK-V3EC
+        U2         M11     T_SWCLK/PH6    PASSIVE     STLINK-V3EC
+
+[00344] T_PWR_SEL2
+        R37        2       2              PASSIVE     Resistor
+        U2         C11     T_PWR_SEL2/PD5 PASSIVE     STLINK-V3EC
+
+[00343] T_PWR_SEL1
+        R36        2       2              PASSIVE     Resistor
+        U2         D10     T_PWR_SEL1/PD4 PASSIVE     STLINK-V3EC
+
+[00342] T_PWR_LED
+        R9         2       2              PASSIVE     Resistor
+        R10        2       2              PASSIVE     Resistor
+        U2         H15     T_PWR_LED/PC6  PASSIVE     STLINK-V3EC
+
+[00341] T_PWR_INT
+        C27        1       1              PASSIVE     Capacitor
+        R23        2       2              PASSIVE     Resistor
+        R34        2       2              PASSIVE     Resistor
+        R38        2       2              PASSIVE     Resistor
+        U2         J2      T_PWR_INT/ADC3_PASSIVE     STLINK-V3EC
+        U8         3       F\A\U\L\T\     PASSIVE     STMPS2151STR
+
+[00340] T_PWR_EXT
+        R25        1       1              PASSIVE     Resistor
+        R26        1       1              PASSIVE     Resistor
+        U2         R4      T_PWR_EXT/PB1  PASSIVE     STLINK-V3EC
+
+[00339] T_PWR_EN
+        R21        2       2              PASSIVE     Resistor
+        R22        2       2              PASSIVE     Resistor
+        U2         R5      T_PWR_EN/PB0   PASSIVE     STLINK-V3EC
+        U7         2       EN/UVLO        PASSIVE     TPS259535DSG
+        U8         4       EN             PASSIVE     STMPS2151STR
+
+[00338] T_JTDI
+        R40        1       1              PASSIVE     Resistor
+        U2         L3      T_JTDI/PF8     PASSIVE     STLINK-V3EC
+
+[00337] T1S.TX
+        SB35       1       1              PASSIVE     SB_ON
+        TP2        1       1              PASSIVE     Test Point
+        U21        1       TX             PASSIVE     PMD Transceiver IC
+
+[00336] T1S.RX
+        SB37       1       1              PASSIVE     SB_ON
+        TP3        1       1              PASSIVE     Test Point
+        U21        4       RX             PASSIVE     PMD Transceiver IC
+
+[00335] T1S.ED
+        SB36       1       1              PASSIVE     SB_ON
+        TP4        1       1              PASSIVE     Test Point
+        U21        3       ED             PASSIVE     PMD Transceiver IC
+
+[00334] T1_P
+        C77        2       2              PASSIVE     Capacitor
+        CN18       1       1              PASSIVE     Header 2x1
+        R99        2       2              PASSIVE     Resistor
+        R116       2       2              PASSIVE     Resistor
+
+[00333] T1_N
+        C78        2       2              PASSIVE     Capacitor
+        CN18       2       2              PASSIVE     Header 2x1
+        R100       1       1              PASSIVE     Resistor
+        R117       1       1              PASSIVE     Resistor
+
+[00332] STLK_VCP_TX
+        R20        1       1              PASSIVE     Resistor
+        U2         A7      STLK_VCP_TX/PG1PASSIVE     STLINK-V3EC
+
+[00331] STLK_VCP_RX
+        R16        1       1              PASSIVE     Resistor
+        U2         C10     STLK_VCP_RX/PG9PASSIVE     STLINK-V3EC
+
+[00330] STLK_USB_P
+        U2         R15     USB_DEV_HS_P/PBPASSIVE     STLINK-V3EC
+        U3         6       D+ ic          PASSIVE     ECMF2-40A100N6
+
+[00329] STLK_USB_N
+        U2         R14     USB_DEV_HS_N/PBPASSIVE     STLINK-V3EC
+        U3         5       D- ic          PASSIVE     ECMF2-40A100N6
+
+[00328] STLK_USB_CN_P
+        CN1        A6      D+1            PASSIVE     USB_TYPE_C_Receptacle
+        CN1        B6      D+2            PASSIVE     USB_TYPE_C_Receptacle
+        U3         1       D+ con         PASSIVE     ECMF2-40A100N6
+
+[00327] STLK_USB_CN_N
+        CN1        A7      D-1            PASSIVE     USB_TYPE_C_Receptacle
+        CN1        B7      D-2            PASSIVE     USB_TYPE_C_Receptacle
+        U3         2       D- con         PASSIVE     ECMF2-40A100N6
+
+[00326] STLK_UCPD_CC2_C
+        C2         1       1              PASSIVE     Capacitor
+        R6         1       1              PASSIVE     Resistor
+        U2         N5      ADCx_IN14/PC4  PASSIVE     STLINK-V3EC
+
+[00325] STLK_UCPD_CC1_C
+        C10        1       1              PASSIVE     Capacitor
+        R13        1       1              PASSIVE     Resistor
+        U2         M5      ADCx_IN13/PC3  PASSIVE     STLINK-V3EC
+
+[00324] STLK_SWDIO
+        CN17       4       4              PASSIVE     Header 4x1
+        U2         A15     STLK_SWDIO/PA13PASSIVE     STLINK-V3EC
+
+[00323] STLK_SWCLK
+        CN17       2       2              PASSIVE     Header 4x1
+        U2         A14     STLK_SWCLK/PA14PASSIVE     STLINK-V3EC
+
+[00322] STLK_OSC_OUT
+        C32        1       1              PASSIVE     Capacitor
+        U2         H1      OSC_OUT/PH1    PASSIVE     STLINK-V3EC
+        X1         3       3              PASSIVE     XTAL_4_PINS
+
+[00321] STLK_OSC_IN
+        C34        2       2              PASSIVE     Capacitor
+        U2         G1      OSC_IN/PH0     PASSIVE     STLINK-V3EC
+        X1         1       1              PASSIVE     XTAL_4_PINS
+
+[00320] STLK_NRST
+        C1         2       2              PASSIVE     Capacitor
+        JP3        1       COMMON         PASSIVE     Jumper_Header 2x1
+        U2         J1      NRST           PASSIVE     STLINK-V3EC
+
+[00319] STLK_LED
+        R11        1       1              PASSIVE     Resistor
+        R12        2       2              PASSIVE     Resistor
+        U2         D15     STLK_LED/PA10  PASSIVE     STLINK-V3EC
+
+[00318] SHGND
+        C76        1       1              PASSIVE     Capacitor
+        CN14       SH1     SH1            PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        CN14       SH2     SH2            PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        SB40       1       1              PASSIVE     SB_ON
+        SB41       1       1              PASSIVE     SB_ON
+
+[00317] RX_P
+        CN14       3       RX+            PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        U19        11      RX+            PASSIVE     KMS-1102NL
+
+[00316] RX_N
+        CN14       6       RX-            PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        U19        9       RX-            PASSIVE     KMS-1102NL
+
+[00315] RMII.TXD1
+        R82        1       1              PASSIVE     Resistor
+        SB33       2       2              PASSIVE     SB_ON
+
+[00314] RMII.TXD0
+        R81        1       1              PASSIVE     Resistor
+        SB32       2       2              PASSIVE     SB_ON
+
+[00313] RMII.TX_EN
+        R79        1       1              PASSIVE     Resistor
+        SB31       2       2              PASSIVE     SB_ON
+
+[00312] RMII.RXD1
+        R74        1       1              PASSIVE     Resistor
+        SB23       2       2              PASSIVE     SB_ON
+
+[00311] RMII.RXD0
+        R73        1       1              PASSIVE     Resistor
+        SB25       2       2              PASSIVE     SB_ON
+
+[00310] RMII.REF_CLK
+        R76        1       1              PASSIVE     Resistor
+        SB27       2       2              PASSIVE     SB_ON
+
+[00309] RMII.MDIO
+        R68        1       1              PASSIVE     Resistor
+        SB28       1       1              PASSIVE     SB_ON
+        U17        12      MDIO           PASSIVE     LAN8742A-CZ-TR
+
+[00308] RMII.MDC
+        SB24       1       1              PASSIVE     SB_ON
+        U17        13      MDC            PASSIVE     LAN8742A-CZ-TR
+
+[00307] RMII.CRS_DV
+        R70        1       1              PASSIVE     Resistor
+        SB26       2       2              PASSIVE     SB_ON
+
+[00306] RD_P
+        R86        1       1              PASSIVE     Resistor
+        U17        23      RXP            PASSIVE     LAN8742A-CZ-TR
+        U18        1       I/O1           PASSIVE     USBLC6-4SC6
+        U19        6       RD+            PASSIVE     KMS-1102NL
+
+[00305] RD_N
+        R85        1       1              PASSIVE     Resistor
+        U17        22      RXN            PASSIVE     LAN8742A-CZ-TR
+        U18        6       I/O4           PASSIVE     USBLC6-4SC6
+        U19        8       RD-            PASSIVE     KMS-1102NL
+
+[00303] PH15
+        CN11       16      16             PASSIVE     Header 16x2
+        U1         6       PH15           PASSIVE     STM32C5A3ZGT6
+
+[00302] PH14
+
+[00301] PH13
+
+[00300] PH12
+
+[00299] PH11
+
+[00298] PH10
+
+[00297] PH9
+
+[00296] PH8
+
+[00295] PH7
+
+[00294] PH6
+
+[00293] PH5
+        CN7        30      30             PASSIVE     Header 19x2
+        CN8        2       2              PASSIVE     Socket 6x1
+        U1         33      PH5            PASSIVE     STM32C5A3ZGT6
+
+[00292] PH4
+        CN7        28      28             PASSIVE     Header 19x2
+        CN8        1       1              PASSIVE     Socket 6x1
+        U1         30      PH4            PASSIVE     STM32C5A3ZGT6
+
+[00291] PH3
+        CN11       29      29             PASSIVE     Header 16x2
+        U1         106     PH3            PASSIVE     STM32C5A3ZGT6
+
+[00290] PH2
+
+[00289] PH1-OSC_OUT
+        R4         1       1              PASSIVE     Resistor
+        SB4        1       1              PASSIVE     SB_ON
+        U1         24      PH1-OSC_OUT    PASSIVE     STM32C5A3ZGT6
+
+[00288] PH1
+        CN7        31      31             PASSIVE     Header 19x2
+        SB4        2       2              PASSIVE     SB_ON
+
+[00287] PH0-OSC_IN
+        R3         1       1              PASSIVE     Resistor
+        SB3        1       1              PASSIVE     SB_ON
+        SB5        1       1              PASSIVE     SB_ON
+        U1         23      PH0-OSC_IN     PASSIVE     STM32C5A3ZGT6
+
+[00286] PH0
+        CN7        29      29             PASSIVE     Header 19x2
+        SB3        2       2              PASSIVE     SB_ON
+
+[00284] PG15
+        CN11       26      26             PASSIVE     Header 16x2
+        CN14       12      LED(Green)_A   PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        SB39       2       2              PASSIVE     SB_ON
+        U1         132     PG15           PASSIVE     STM32C5A3ZGT6
+
+[00283] PG14
+        CN12       23      23             PASSIVE     Header 16x2
+        SB38       2       2              PASSIVE     SB_ON
+        U1         129     PG14           PASSIVE     STM32C5A3ZGT6
+
+[00282] PG13
+        CN11       30      30             PASSIVE     Header 16x2
+        SB32       1       1              PASSIVE     SB_ON
+        U1         128     PG13           PASSIVE     STM32C5A3ZGT6
+
+[00281] PG12
+        CN11       28      28             PASSIVE     Header 16x2
+        SB33       1       1              PASSIVE     SB_ON
+        U1         127     PG12           PASSIVE     STM32C5A3ZGT6
+
+[00280] PG11
+        CN11       32      32             PASSIVE     Header 16x2
+        SB31       1       1              PASSIVE     SB_ON
+        U1         126     PG11           PASSIVE     STM32C5A3ZGT6
+
+[00279] PG10
+        CN11       27      27             PASSIVE     Header 16x2
+        CN19       21      GPIO_SPI_NSS   PASSIVE     M2-Generic_Socket-KeyA
+        U1         125     PG10           PASSIVE     STM32C5A3ZGT6
+
+[00278] PG9
+        CN11       25      25             PASSIVE     Header 16x2
+        CN19       18      GPIO-LDO_EN    PASSIVE     M2-Generic_Socket-KeyA
+        U1         124     PG9            PASSIVE     STM32C5A3ZGT6
+
+[00277] PG8
+        CN12       28      28             PASSIVE     Header 16x2
+        CN19       38      GPIO-LED2      PASSIVE     M2-Generic_Socket-KeyA
+        U1         93      PG8            PASSIVE     STM32C5A3ZGT6
+
+[00276] PG7
+        CN12       29      29             PASSIVE     Header 16x2
+        CN19       42      GPIO-LED1      PASSIVE     M2-Generic_Socket-KeyA
+        U1         92      PG7            PASSIVE     STM32C5A3ZGT6
+
+[00275] PG6
+        CN12       32      32             PASSIVE     Header 16x2
+        CN19       40      GPIO / ERR / INPASSIVE     M2-Generic_Socket-KeyA
+        U1         91      PG6            PASSIVE     STM32C5A3ZGT6
+
+[00274] PG5
+        CN12       30      30             PASSIVE     Header 16x2
+        CN19       62      GPIO / ERR / INPASSIVE     M2-Generic_Socket-KeyA
+        U1         90      PG5            PASSIVE     STM32C5A3ZGT6
+
+[00273] PG4
+        CN12       31      31             PASSIVE     Header 16x2
+        U1         89      PG4            PASSIVE     STM32C5A3ZGT6
+
+[00272] PG3
+        CN11       3       3              PASSIVE     Header 16x2
+        U1         88      PG3            PASSIVE     STM32C5A3ZGT6
+
+[00271] PG2
+        CN11       1       1              PASSIVE     Header 16x2
+        LD3        2                      PASSIVE     LED_blue
+        U1         87      PG2            PASSIVE     STM32C5A3ZGT6
+
+[00270] PG1
+        CN11       20      20             PASSIVE     Header 16x2
+        LD2        2                      PASSIVE     LED_red
+        U1         57      PG1            PASSIVE     STM32C5A3ZGT6
+
+[00269] PG0
+        CN11       21      21             PASSIVE     Header 16x2
+        SB7        1       1              PASSIVE     SB_ON
+        U1         56      PG0            PASSIVE     STM32C5A3ZGT6
+
+[00267] PF15
+        CN10       6       6              PASSIVE     Header 19x2
+        U1         55      PF15           PASSIVE     STM32C5A3ZGT6
+
+[00266] PF14
+        CN10       10      10             PASSIVE     Header 19x2
+        U1         54      PF14           PASSIVE     STM32C5A3ZGT6
+
+[00265] PF13
+        CN10       22      22             PASSIVE     Header 19x2
+        U1         53      PF13           PASSIVE     STM32C5A3ZGT6
+
+[00264] PF12
+        CN10       24      24             PASSIVE     Header 19x2
+        U1         50      PF12           PASSIVE     STM32C5A3ZGT6
+
+[00263] PF11
+        SB159      2       2              PASSIVE     SB_ON
+        U1         49      PF11           PASSIVE     STM32C5A3ZGT6
+
+[00262] PF10
+        SB167      2       2              PASSIVE     SB_ON
+        U1         22      PF10           PASSIVE     STM32C5A3ZGT6
+
+[00261] PF9
+        SB166      2       2              PASSIVE     SB_ON
+        U1         21      PF9            PASSIVE     STM32C5A3ZGT6
+
+[00260] PF8
+        SB165      2       2              PASSIVE     SB_ON
+        U1         20      PF8            PASSIVE     STM32C5A3ZGT6
+
+[00259] PF7
+        SB164      2       2              PASSIVE     SB_ON
+        U1         19      PF7            PASSIVE     STM32C5A3ZGT6
+
+[00258] PF6
+        SB163      2       2              PASSIVE     SB_ON
+        U1         18      PF6            PASSIVE     STM32C5A3ZGT6
+
+[00257] PF5
+        CN12       20      20             PASSIVE     Header 16x2
+        SB51       2       2              PASSIVE     SB_ON
+        U1         15      PF5            PASSIVE     STM32C5A3ZGT6
+
+[00256] PF4
+        CN11       19      19             PASSIVE     Header 16x2
+        U1         14      PF4            PASSIVE     STM32C5A3ZGT6
+
+[00255] PF3
+        CN11       18      18             PASSIVE     Header 16x2
+        U1         13      PF3            PASSIVE     STM32C5A3ZGT6
+
+[00254] PF2
+        CN11       14      14             PASSIVE     Header 16x2
+        U1         12      PF2            PASSIVE     STM32C5A3ZGT6
+
+[00253] PF1
+        CN11       13      13             PASSIVE     Header 16x2
+        CN19       60      I2C_SCL        PASSIVE     M2-Generic_Socket-KeyA
+        U1         11      PF1            PASSIVE     STM32C5A3ZGT6
+
+[00252] PF0
+        CN11       15      15             PASSIVE     Header 16x2
+        CN19       58      I2C_SDA        PASSIVE     M2-Generic_Socket-KeyA
+        U1         10      PF0            PASSIVE     STM32C5A3ZGT6
+
+[00250] PE15
+        CN12       15      15             PASSIVE     Header 16x2
+        SB29       2       2              PASSIVE     SB_ON
+        U1         68      PE15           PASSIVE     STM32C5A3ZGT6
+
+[00249] PE14
+        CN10       34      34             PASSIVE     Header 19x2
+        U1         67      PE14           PASSIVE     STM32C5A3ZGT6
+
+[00248] PE13
+        CN7        36      36             PASSIVE     Header 19x2
+        CN8        5       5              PASSIVE     Socket 6x1
+        U1         66      PE13           PASSIVE     STM32C5A3ZGT6
+
+[00247] PE12
+        CN12       17      17             PASSIVE     Header 16x2
+        SB28       2       2              PASSIVE     SB_ON
+        U1         65      PE12           PASSIVE     STM32C5A3ZGT6
+
+[00246] PE11
+        SB154      1       1              PASSIVE     SB_ON
+        U1         64      PE11           PASSIVE     STM32C5A3ZGT6
+
+[00245] PE10
+        SB155      1       1              PASSIVE     SB_ON
+        U1         63      PE10           PASSIVE     STM32C5A3ZGT6
+
+[00244] PE9
+        SB156      1       1              PASSIVE     SB_ON
+        U1         60      PE9            PASSIVE     STM32C5A3ZGT6
+
+[00243] PE8
+        SB157      1       1              PASSIVE     SB_ON
+        U1         59      PE8            PASSIVE     STM32C5A3ZGT6
+
+[00242] PE7
+        SB158      1       1              PASSIVE     SB_ON
+        U1         58      PE7            PASSIVE     STM32C5A3ZGT6
+
+[00241] PE6
+        CN11       12      12             PASSIVE     Header 16x2
+        SB21       1       1              PASSIVE     SB_ON
+
+[00240] PE5
+        CN11       10      10             PASSIVE     Header 16x2
+        SB20       1       1              PASSIVE     SB_ON
+
+[00239] PE4
+        CN11       9       9              PASSIVE     Header 16x2
+        SB19       1       1              PASSIVE     SB_ON
+
+[00238] PE3
+        CN11       7       7              PASSIVE     Header 16x2
+        SB18       1       1              PASSIVE     SB_ON
+
+[00237] PE2
+        CN11       5       5              PASSIVE     Header 16x2
+        SB17       2       2              PASSIVE     SB_ON
+
+[00236] PE1
+        CN11       23      23             PASSIVE     Header 16x2
+        U1         142     PE1            PASSIVE     STM32C5A3ZGT6
+
+[00235] PE0
+        SB161      1       1              PASSIVE     SB_ON
+        U1         141     PE0            PASSIVE     STM32C5A3ZGT6
+
+[00233] PD15
+        CN12       18      18             PASSIVE     Header 16x2
+        U1         86      PD15           PASSIVE     STM32C5A3ZGT6
+
+[00232] PD14
+        CN12       14      14             PASSIVE     Header 16x2
+        U1         85      PD14           PASSIVE     STM32C5A3ZGT6
+
+[00231] PD13
+        CN12       12      12             PASSIVE     Header 16x2
+        U1         82      PD13           PASSIVE     STM32C5A3ZGT6
+
+[00230] PD12
+        CN12       11      11             PASSIVE     Header 16x2
+        U1         81      PD12           PASSIVE     STM32C5A3ZGT6
+
+[00229] PD11
+        CN12       13      13             PASSIVE     Header 16x2
+        U1         80      PD11           PASSIVE     STM32C5A3ZGT6
+
+[00228] PD10
+        CN12       27      27             PASSIVE     Header 16x2
+        SB36       2       2              PASSIVE     SB_ON
+        U1         79      PD10           PASSIVE     STM32C5A3ZGT6
+
+[00227] PD9
+        CN11       31      31             PASSIVE     Header 16x2
+        SB35       2       2              PASSIVE     SB_ON
+        U1         78      PD9            PASSIVE     STM32C5A3ZGT6
+
+[00226] PD8
+        CN12       19      19             PASSIVE     Header 16x2
+        SB37       2       2              PASSIVE     SB_ON
+        U1         77      PD8            PASSIVE     STM32C5A3ZGT6
+
+[00225] PD7
+        CN11       24      24             PASSIVE     Header 16x2
+        U1         123     PD7            PASSIVE     STM32C5A3ZGT6
+
+[00224] PD6
+        CN9        1       1              PASSIVE     Socket 8x1
+        CN10       37      37             PASSIVE     Header 19x2
+        U1         122     PD6            PASSIVE     STM32C5A3ZGT6
+
+[00223] PD5
+        CN9        2       2              PASSIVE     Socket 8x1
+        CN10       35      35             PASSIVE     Header 19x2
+        U1         119     PD5            PASSIVE     STM32C5A3ZGT6
+
+[00222] PD4
+        CN10       36      36             PASSIVE     Header 19x2
+        U1         118     PD4            PASSIVE     STM32C5A3ZGT6
+
+[00221] PD3
+        CN10       38      38             PASSIVE     Header 19x2
+        U1         117     PD3            PASSIVE     STM32C5A3ZGT6
+
+[00220] PD2
+        CN7        4       4              PASSIVE     Header 19x2
+        U1         116     PD2            PASSIVE     STM32C5A3ZGT6
+
+[00219] PD1
+        CN11       17      17             PASSIVE     Header 16x2
+        SB26       1       1              PASSIVE     SB_ON
+        U1         115     PD1            PASSIVE     STM32C5A3ZGT6
+
+[00218] PD0
+        CN7        21      21             PASSIVE     Header 19x2
+        SB50       1       1              PASSIVE     SB_ON
+        U1         114     PD0            PASSIVE     STM32C5A3ZGT6
+
+[00216] PC15-OSC32_OUT
+        R2         2       2              PASSIVE     Resistor
+        SB2        1       1              PASSIVE     SB_ON
+        U1         9       PC15-OSC32_OUT PASSIVE     STM32C5A3ZGT6
+
+[00215] PC15
+        CN7        27      27             PASSIVE     Header 19x2
+        SB2        2       2              PASSIVE     SB_ON
+
+[00214] PC14-OSC32_IN
+        R1         2       2              PASSIVE     Resistor
+        SB1        1       1              PASSIVE     SB_ON
+        U1         8       PC14-OSC32_IN  PASSIVE     STM32C5A3ZGT6
+
+[00213] PC14
+        CN7        25      25             PASSIVE     Header 19x2
+        SB1        2       2              PASSIVE     SB_ON
+
+[00212] PC13
+        B1         1       1              PASSIVE     SW_BLUE_KSC721JLFS
+        B1         2       2              PASSIVE     SW_BLUE_KSC721JLFS
+        CN7        23      23             PASSIVE     Header 19x2
+        R47        2       2              PASSIVE     Resistor
+        U1         7       PC13           PASSIVE     STM32C5A3ZGT6
+        U13        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00211] PC12
+        CN7        3       3              PASSIVE     Header 19x2
+        U1         113     PC12           PASSIVE     STM32C5A3ZGT6
+
+[00210] PC11
+        CN7        2       2              PASSIVE     Header 19x2
+        U1         112     PC11           PASSIVE     STM32C5A3ZGT6
+
+[00209] PC10
+        CN7        1       1              PASSIVE     Header 19x2
+        U1         111     PC10           PASSIVE     STM32C5A3ZGT6
+
+[00208] PC9
+        CN10       1       1              PASSIVE     Header 19x2
+        SB49       1       1              PASSIVE     SB_ON
+        U1         99      PC9            PASSIVE     STM32C5A3ZGT6
+
+[00207] PC8
+        CN10       2       2              PASSIVE     Header 19x2
+        SB48       1       1              PASSIVE     SB_ON
+        U1         98      PC8            PASSIVE     STM32C5A3ZGT6
+
+[00206] PC7
+        CN10       4       4              PASSIVE     Header 19x2
+        U1         97      PC7            PASSIVE     STM32C5A3ZGT6
+
+[00205] PC6
+        CN5        2       2              PASSIVE     Socket 10x1
+        CN10       19      19             PASSIVE     Header 19x2
+        U1         96      PC6            PASSIVE     STM32C5A3ZGT6
+
+[00204] PC5
+        CN12       24      24             PASSIVE     Header 16x2
+        SB23       1       1              PASSIVE     SB_ON
+        U1         45      PC5            PASSIVE     STM32C5A3ZGT6
+
+[00203] PC4
+        CN12       22      22             PASSIVE     Header 16x2
+        SB25       1       1              PASSIVE     SB_ON
+        U1         44      PC4            PASSIVE     STM32C5A3ZGT6
+
+[00202] PC3
+        CN7        37      37             PASSIVE     Header 19x2
+        U1         29      PC3            PASSIVE     STM32C5A3ZGT6
+
+[00201] PC2
+        CN7        35      35             PASSIVE     Header 19x2
+        U1         28      PC2            PASSIVE     STM32C5A3ZGT6
+
+[00200] PC1
+        CN12       21      21             PASSIVE     Header 16x2
+        SB24       2       2              PASSIVE     SB_ON
+        U1         27      PC1            PASSIVE     STM32C5A3ZGT6
+
+[00199] PC0
+        CN7        38      38             PASSIVE     Header 19x2
+        CN8        6       6              PASSIVE     Socket 6x1
+        U1         26      PC0            PASSIVE     STM32C5A3ZGT6
+
+[00197] PB15
+        CN10       26      26             PASSIVE     Header 19x2
+        U1         76      PB15           PASSIVE     STM32C5A3ZGT6
+
+[00196] PB14
+        CN10       28      28             PASSIVE     Header 19x2
+        U1         75      PB14           PASSIVE     STM32C5A3ZGT6
+
+[00195] PB13
+        CN10       30      30             PASSIVE     Header 19x2
+        U1         74      PB13           PASSIVE     STM32C5A3ZGT6
+
+[00194] PB12
+        CN10       16      16             PASSIVE     Header 19x2
+        U1         73      PB12           PASSIVE     STM32C5A3ZGT6
+
+[00193] PB11
+
+[00192] PB10
+        CN9        7       7              PASSIVE     Socket 8x1
+        CN10       25      25             PASSIVE     Header 19x2
+        U1         69      PB10           PASSIVE     STM32C5A3ZGT6
+
+[00191] PB9
+        CN7        26      26             PASSIVE     Header 19x2
+        SB47       1       1              PASSIVE     SB_ON
+        U1         140     PB9            PASSIVE     STM32C5A3ZGT6
+
+[00190] PB8
+        CN7        10      10             PASSIVE     Header 19x2
+        SB46       1       1              PASSIVE     SB_ON
+        U1         139     PB8            PASSIVE     STM32C5A3ZGT6
+
+[00189] PB7
+        CN5        9       9              PASSIVE     Socket 10x1
+        CN10       5       5              PASSIVE     Header 19x2
+        U1         137     PB7            PASSIVE     STM32C5A3ZGT6
+
+[00188] PB6
+        CN5        10      10             PASSIVE     Socket 10x1
+        CN10       3       3              PASSIVE     Header 19x2
+        U1         136     PB6            PASSIVE     STM32C5A3ZGT6
+
+[00187] PB5
+        CN5        3       3              PASSIVE     Socket 10x1
+        CN10       17      17             PASSIVE     Header 19x2
+        U1         135     PB5            PASSIVE     STM32C5A3ZGT6
+
+[00186] PB4
+        CN9        6       6              PASSIVE     Socket 8x1
+        CN10       27      27             PASSIVE     Header 19x2
+        U1         134     (NJTRST)PB4    PASSIVE     STM32C5A3ZGT6
+
+[00185] PB3
+        CN9        4       4              PASSIVE     Socket 8x1
+        CN10       31      31             PASSIVE     Header 19x2
+        SB16       2       2              PASSIVE     SB_ON
+
+[00184] PB2
+        SB160      1       1              PASSIVE     SB_ON
+        U1         48      PB2            PASSIVE     STM32C5A3ZGT6
+
+[00183] PB1
+        CN10       18      18             PASSIVE     Header 19x2
+        U1         47      PB1            PASSIVE     STM32C5A3ZGT6
+
+[00182] PB0
+        CN7        34      34             PASSIVE     Header 19x2
+        CN8        4       4              PASSIVE     Socket 6x1
+        U1         46      PB0            PASSIVE     STM32C5A3ZGT6
+
+[00180] PA15
+        CN7        17      17             PASSIVE     Header 19x2
+        SB15       2       2              PASSIVE     SB_ON
+
+[00179] PA14
+        CN7        15      15             PASSIVE     Header 19x2
+        SB14       2       2              PASSIVE     SB_ON
+
+[00178] PA13
+        CN7        13      13             PASSIVE     Header 19x2
+        SB13       2       2              PASSIVE     SB_ON
+
+[00177] PA12
+
+[00176] PA11
+
+[00175] PA10
+        CN9        3       3              PASSIVE     Socket 8x1
+        CN10       33      33             PASSIVE     Header 19x2
+        U1         102     PA10           PASSIVE     STM32C5A3ZGT6
+
+[00174] PA9
+        CN5        1       1              PASSIVE     Socket 10x1
+        CN10       21      21             PASSIVE     Header 19x2
+        U1         101     PA9            PASSIVE     STM32C5A3ZGT6
+
+[00173] PA8
+        CN9        8       8              PASSIVE     Socket 8x1
+        CN10       23      23             PASSIVE     Header 19x2
+        U1         100     PA8            PASSIVE     STM32C5A3ZGT6
+
+[00172] PA7
+        CN5        4       4              PASSIVE     Socket 10x1
+        CN10       15      15             PASSIVE     Header 19x2
+        CN19       17      GPIO_SPI_MOSI  PASSIVE     M2-Generic_Socket-KeyA
+        U1         43      PA7            PASSIVE     STM32C5A3ZGT6
+
+[00171] PA6
+        CN5        5       5              PASSIVE     Socket 10x1
+        CN10       13      13             PASSIVE     Header 19x2
+        CN19       19      GPIO_SPI_MISO  PASSIVE     M2-Generic_Socket-KeyA
+        U1         42      PA6            PASSIVE     STM32C5A3ZGT6
+
+[00170] PA5
+        CN5        6       6              PASSIVE     Socket 10x1
+        CN10       11      11             PASSIVE     Header 19x2
+        CN19       16      GPIO_SPI_SCK   PASSIVE     M2-Generic_Socket-KeyA
+        SB8        1       1              PASSIVE     SB_ON
+        U1         41      PA5            PASSIVE     STM32C5A3ZGT6
+
+[00169] PA4
+        CN7        32      32             PASSIVE     Header 19x2
+        CN8        3       3              PASSIVE     Socket 6x1
+        U1         40      PA4            PASSIVE     STM32C5A3ZGT6
+
+[00168] PA3
+        CN7        11      11             PASSIVE     Header 19x2
+        SB12       1       1              PASSIVE     SB_ON
+
+[00167] PA2
+        CN7        9       9              PASSIVE     Header 19x2
+        SB11       1       1              PASSIVE     SB_ON
+
+[00166] PA1
+        CN12       26      26             PASSIVE     Header 16x2
+        SB27       1       1              PASSIVE     SB_ON
+        U1         35      PA1            PASSIVE     STM32C5A3ZGT6
+
+[00165] PA0
+        CN9        5       5              PASSIVE     Socket 8x1
+        CN10       29      29             PASSIVE     Header 19x2
+        U1         34      PA0            PASSIVE     STM32C5A3ZGT6
+
+[00164] OSC_OUT
+        C59        1       1              PASSIVE     Capacitor
+        R4         2       2              PASSIVE     Resistor
+        X3         3       3              PASSIVE     XTAL_4_PINS
+
+[00163] OSC_IN
+        C62        1       1              PASSIVE     Capacitor
+        R3         2       2              PASSIVE     Resistor
+        X3         1       1              PASSIVE     XTAL_4_PINS
+
+[00162] OSC32_OUT
+        C61        2       2              PASSIVE     Capacitor
+        R2         1       1              PASSIVE     Resistor
+        X2         1       X1             PASSIVE     XTAL_2_PINS
+
+[00161] OSC32_IN
+        C60        2       2              PASSIVE     Capacitor
+        R1         1       1              PASSIVE     Resistor
+        X2         2       X2             PASSIVE     XTAL_2_PINS
+
+[00160] NRST
+        B2         3       3              PASSIVE     SW_BLACK_KSC321JLFS
+        B2         4       4              PASSIVE     SW_BLACK_KSC321JLFS
+        C56        2       2              PASSIVE     Capacitor
+        CN4        10      10             PASSIVE     Header 10x2
+        CN6        3       3              PASSIVE     Socket 8x1
+        CN7        14      14             PASSIVE     Header 19x2
+        R28        2       2              PASSIVE     Resistor
+        SB30       1       1              PASSIVE     SB_ON
+        SB44       1       1              PASSIVE     SB_ON
+        U1         25      NRST           PASSIVE     STM32C5A3ZGT6
+        U6         1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+        U14        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00134] NetTP9_1
+        TP9        1       1              PASSIVE     Test Point
+        U20        2       EN_FAULT       PASSIVE     STEF05SGR
+
+[00133] NetSB30_2
+        SB30       2       2              PASSIVE     SB_ON
+        U17        15      nRST           PASSIVE     LAN8742A-CZ-TR
+
+[00132] NetR97_2
+        R97        2       2              PASSIVE     Resistor
+        SB38       1       1              PASSIVE     SB_ON
+        SB39       1       1              PASSIVE     SB_ON
+        U17        2       LED2/nINT/nPME/PASSIVE     LAN8742A-CZ-TR
+
+[00131] NetR93_2
+        R93        2       2              PASSIVE     Resistor
+        U19        10      CT             PASSIVE     KMS-1102NL
+
+[00130] NetR88_2
+        R88        2       2              PASSIVE     Resistor
+        U19        15      CT             PASSIVE     KMS-1102NL
+
+[00129] NetR87_1
+        R87        1       1              PASSIVE     Resistor
+        U20        1       I_LIM          PASSIVE     STEF05SGR
+
+[00128] NetR82_2
+        R82        2       2              PASSIVE     Resistor
+        U17        18      TXD1           PASSIVE     LAN8742A-CZ-TR
+
+[00127] NetR81_2
+        R81        2       2              PASSIVE     Resistor
+        U17        17      TXD0           PASSIVE     LAN8742A-CZ-TR
+
+[00126] NetR80_1
+        R80        1       1              PASSIVE     Resistor
+        U17        24      RBIAS          PASSIVE     LAN8742A-CZ-TR
+
+[00125] NetR79_2
+        R79        2       2              PASSIVE     Resistor
+        U17        16      TXEN           PASSIVE     LAN8742A-CZ-TR
+
+[00124] NetR78_2
+        R78        2       2              PASSIVE     Resistor
+        U17        4       XTAL2          PASSIVE     LAN8742A-CZ-TR
+
+[00123] NetR76_2
+        R76        2       2              PASSIVE     Resistor
+        R77        1       1              PASSIVE     Resistor
+        U17        14      nINT/REFCLKO   PASSIVE     LAN8742A-CZ-TR
+
+[00122] NetR74_2
+        R74        2       2              PASSIVE     Resistor
+        R75        1       1              PASSIVE     Resistor
+        U17        7       RXD1/MODE1     PASSIVE     LAN8742A-CZ-TR
+
+[00121] NetR72_1
+        R72        1       1              PASSIVE     Resistor
+        R73        2       2              PASSIVE     Resistor
+        U17        8       RXD0/MODE0     PASSIVE     LAN8742A-CZ-TR
+
+[00120] NetR71_1
+        R71        1       1              PASSIVE     Resistor
+        U17        10      RXER/PHYAD0    PASSIVE     LAN8742A-CZ-TR
+
+[00119] NetR69_1
+        R69        1       1              PASSIVE     Resistor
+        R70        2       2              PASSIVE     Resistor
+        U17        11      CRS_DV/MODE2   PASSIVE     LAN8742A-CZ-TR
+
+[00118] NetR53_2
+        R53        2       2              PASSIVE     Resistor
+        U1         110     PA15(JTDI)     PASSIVE     STM32C5A3ZGT6
+
+[00117] NetR51_2
+        R51        2       2              PASSIVE     Resistor
+        SB8        2       2              PASSIVE     SB_ON
+
+[00116] NetR35_1
+        R35        1       1              PASSIVE     Resistor
+        R36        1       1              PASSIVE     Resistor
+        R37        1       1              PASSIVE     Resistor
+        U7         7       ILM            PASSIVE     TPS259535DSG
+
+[00115] NetR33_1
+        R33        1       1              PASSIVE     Resistor
+        U2         D4      HW_TYP_0/PI4   PASSIVE     STLINK-V3EC
+
+[00114] NetR29_1
+        R29        1       1              PASSIVE     Resistor
+        U2         C4      HW_TYP_1/PI5   PASSIVE     STLINK-V3EC
+
+[00113] NetR28_1
+        R28        1       1              PASSIVE     Resistor
+        U2         P3      T_NRST/PA6     PASSIVE     STLINK-V3EC
+
+[00112] NetR8_1
+        R8         1       1              PASSIVE     Resistor
+        U2         J15     REXT_OTGPHY    PASSIVE     STLINK-V3EC
+
+[00111] NetR7_1
+        R7         1       1              PASSIVE     Resistor
+        U2         F15     T_MCO/PA8      PASSIVE     STLINK-V3EC
+
+[00110] NetQ4_1
+        Q4         1       G              PASSIVE     MOSFET_N-CHANNEL
+        R104       2       2              PASSIVE     Resistor
+        R105       1       1              PASSIVE     Resistor
+
+[00109] NetQ3_3
+        Q3         3       D              PASSIVE     MOSFET_N-CHANNEL
+        R95        2       2              PASSIVE     Resistor
+        R107       1       1              PASSIVE     Resistor
+
+[00108] NetQ2_3
+        Q2         3       D              PASSIVE     MOSFET_N-CHANNEL
+        R94        2       2              PASSIVE     Resistor
+        R106       1       1              PASSIVE     Resistor
+
+[00107] NetQ1_1
+        Q1         1       G              PASSIVE     MOSFET_N-CHANNEL
+        R51        1       1              PASSIVE     Resistor
+        R52        2       2              PASSIVE     Resistor
+
+[00106] NetLD7_1
+        LD7        1                      PASSIVE     LED_green
+        R44        1       1              PASSIVE     Resistor
+
+[00105] NetLD6_2
+        LD6        2       Green_cathode  PASSIVE     LED_BICOLOR
+        R9         1       1              PASSIVE     Resistor
+
+[00104] NetLD6_1
+        LD6        1       Red_anode      PASSIVE     LED_BICOLOR
+        R10        1       1              PASSIVE     Resistor
+
+[00103] NetLD5_2
+        LD5        2                      PASSIVE     LED_green
+        Q4         3       D              PASSIVE     MOSFET_N-CHANNEL
+
+[00102] NetLD5_1
+        LD5        1                      PASSIVE     LED_green
+        R108       1       1              PASSIVE     Resistor
+
+[00101] NetLD4_2
+        LD4        2       Green_cathode  PASSIVE     LED_BICOLOR
+        R11        2       2              PASSIVE     Resistor
+
+[00100] NetLD4_1
+        LD4        1       Red_anode      PASSIVE     LED_BICOLOR
+        R12        1       1              PASSIVE     Resistor
+
+[00099] NetLD3_1
+        LD3        1                      PASSIVE     LED_blue
+        R19        1       1              PASSIVE     Resistor
+
+[00098] NetLD2_1
+        LD2        1                      PASSIVE     LED_red
+        R18        1       1              PASSIVE     Resistor
+
+[00097] NetLD1_2
+        LD1        2                      PASSIVE     LED_green
+        Q1         3       D              PASSIVE     MOSFET_N-CHANNEL
+        SB7        2       2              PASSIVE     SB_ON
+
+[00096] NetLD1_1
+        LD1        1                      PASSIVE     LED_green
+        R17        1       1              PASSIVE     Resistor
+
+[00095] NetJP8_1
+        JP8        1       COMMON         PASSIVE     Jumper_Header 2x1
+        R117       2       2              PASSIVE     Resistor
+
+[00094] NetJP7_2
+        JP7        2       NO             PASSIVE     Jumper_Header 2x1
+        R116       1       1              PASSIVE     Resistor
+
+[00093] NetJP2_1
+        JP2        1       COMMON         PASSIVE     Jumper_Header 2x1
+        R110       2       2              PASSIVE     Resistor
+
+[00092] NetD3_2
+        D3         2       K              PASSIVE     SCHOTTKY_1A_2K
+        R111       2       2              PASSIVE     Resistor
+
+[00090] NetCN19_66
+        CN19       66      NRST           PASSIVE     M2-Generic_Socket-KeyA
+        SB44       2       2              PASSIVE     SB_ON
+
+[00089] NetCN19_54
+        CN19       54      XSPI_C\S\3\    PASSIVE     M2-Generic_Socket-KeyA
+        SB43       2       2              PASSIVE     SB_ON
+
+[00085] NetCN19_20
+        CN19       20      XSPI_C\S\2\    PASSIVE     M2-Generic_Socket-KeyA
+        SB42       2       2              PASSIVE     SB_ON
+        SB45       2       2              PASSIVE     SB_ON
+
+[00081] NetCN14_11
+        CN14       11      LED(Green)_K   PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        R103       2       2              PASSIVE     Resistor
+
+[00080] NetCN14_10
+        CN14       10      LED(Yellow)_A  PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        U17        3       LED1/nINT/nPME/PASSIVE     LAN8742A-CZ-TR
+
+[00079] NetCN14_9
+        CN14       9       LED(Yellow)_K  PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        R96        2       2              PASSIVE     Resistor
+
+[00078] NetCN14_7
+        CN14       7       NC             PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        CN14       8       NC             PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        R92        2       2              PASSIVE     Resistor
+
+[00077] NetCN14_4
+        CN14       4       NC             PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        CN14       5       NC             PASSIVE     CON_RJ45_KRJ-CB4.2GYZNL
+        R91        2       2              PASSIVE     Resistor
+
+[00073] NetCN13_B5
+        CN13       B5      CC2            PASSIVE     USB_TYPE_C_Receptacle
+        R107       2       2              PASSIVE     Resistor
+        U24        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00067] NetCN13_A5
+        CN13       A5      CC1            PASSIVE     USB_TYPE_C_Receptacle
+        R106       2       2              PASSIVE     Resistor
+        U23        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00063] NetCN6_1
+        CN6        1       1              PASSIVE     Socket 8x1
+        R50        1       1              PASSIVE     Resistor
+
+[00062] NetCN5_8
+        CN5        8       8              PASSIVE     Socket 10x1
+        CN10       7       7              PASSIVE     Header 19x2
+        SB6        2       2              PASSIVE     SB_ON
+
+[00061] NetCN4_11
+        CN4        11      11             PASSIVE     Header 10x2
+        CN4        13      13             PASSIVE     Header 10x2
+        R46        2       2              PASSIVE     Resistor
+
+[00056] NetCN1_B5
+        CN1        B5      CC2            PASSIVE     USB_TYPE_C_Receptacle
+        R5         1       1              PASSIVE     Resistor
+        R6         2       2              PASSIVE     Resistor
+
+[00050] NetCN1_A5
+        CN1        A5      CC1            PASSIVE     USB_TYPE_C_Receptacle
+        R13        2       2              PASSIVE     Resistor
+        R14        1       1              PASSIVE     Resistor
+
+[00047] NetC87_1
+        C87        1       1              PASSIVE     Capacitor
+        JP6        3       3              PASSIVE     Jumper_Header 3x1
+
+[00046] NetC85_1
+        C85        1       1              PASSIVE     Capacitor
+        JP6        1       1              PASSIVE     Jumper_Header 3x1
+        R111       1       1              PASSIVE     Resistor
+
+[00045] NetC79_2
+        C79        2       2              PASSIVE     Capacitor
+        JP7        1       COMMON         PASSIVE     Jumper_Header 2x1
+        JP8        2       NO             PASSIVE     Jumper_Header 2x1
+        R98        2       2              PASSIVE     Resistor
+        R99        1       1              PASSIVE     Resistor
+        R100       2       2              PASSIVE     Resistor
+        TP5        1       1              PASSIVE     Test Point
+
+[00044] NetC76_2
+        C76        2       2              PASSIVE     Capacitor
+        R88        1       1              PASSIVE     Resistor
+        R91        1       1              PASSIVE     Resistor
+        R92        1       1              PASSIVE     Resistor
+        R93        1       1              PASSIVE     Resistor
+
+[00043] NetC72_2
+        C72        2       2              PASSIVE     Capacitor
+        U20        3       dv/dt          PASSIVE     STEF05SGR
+
+[00042] NetC68_2
+        C68        2       2              PASSIVE     Capacitor
+        R78        1       1              PASSIVE     Resistor
+        X4         1       1              PASSIVE     XTAL_4_PINS
+
+[00041] NetC67_2
+        C67        2       2              PASSIVE     Capacitor
+        C69        2       2              PASSIVE     Capacitor
+        C70        2       2              PASSIVE     Capacitor
+        C71        2       2              PASSIVE     Capacitor
+        C74        2       2              PASSIVE     Capacitor
+        C75        2       2              PASSIVE     Capacitor
+        L1         2       2              PASSIVE     BEAD
+        R83        2       2              PASSIVE     Resistor
+        R84        2       2              PASSIVE     Resistor
+        R85        2       2              PASSIVE     Resistor
+        R86        2       2              PASSIVE     Resistor
+        U17        1       VDD2A          PASSIVE     LAN8742A-CZ-TR
+        U17        19      VDD1A          PASSIVE     LAN8742A-CZ-TR
+        U18        5       VBUS           PASSIVE     USBLC6-4SC6
+        U19        2       CT             PASSIVE     KMS-1102NL
+        U19        7       CT             PASSIVE     KMS-1102NL
+
+[00040] NetC66_2
+        C66        2       2              PASSIVE     Capacitor
+        U17        5       XTAL1/CLKIN    PASSIVE     LAN8742A-CZ-TR
+        X4         3       3              PASSIVE     XTAL_4_PINS
+
+[00039] NetC64_2
+        C64        2       2              PASSIVE     Capacitor
+        C65        2       2              PASSIVE     Capacitor
+        U17        6       VDDCR          PASSIVE     LAN8742A-CZ-TR
+
+[00038] NetC48_2
+        C48        2       2              PASSIVE     Capacitor
+        U1         70      VCAP           PASSIVE     STM32C5A3ZGT6
+
+[00037] NetC36_2
+        C36        2       2              PASSIVE     Capacitor
+        C37        2       2              PASSIVE     Capacitor
+        SB53       2       2              PASSIVE     SB_ON
+        U15        4       VOUT           PASSIVE     IC_LD39100PUx
+
+[00036] NetC33_2
+        C33        2       2              PASSIVE     Capacitor
+        D1         2       K              PASSIVE     SCHOTTKY_1A_2K
+        D2         2       K              PASSIVE     SCHOTTKY_1A_2K
+        U11        3       VIN            PASSIVE     ST730M33R
+        U11        5       EN             PASSIVE     ST730M33R
+
+[00035] NetC18_2
+        C18        2       2              PASSIVE     Capacitor
+        U7         1       dVdt           PASSIVE     TPS259535DSG
+
+[00034] NetC12_2
+        C12        2       2              PASSIVE     Capacitor
+        U2         M10     VCAP1          PASSIVE     STLINK-V3EC
+
+[00033] NetC7_2
+        C7         2       2              PASSIVE     Capacitor
+        U2         J14     V12_OTGPHY     PASSIVE     STLINK-V3EC
+
+[00032] NetC4_2
+        C4         2       2              PASSIVE     Capacitor
+        U2         F13     VCAP2          PASSIVE     STLINK-V3EC
+
+[00031] LINE_P
+        L2         4                      PASSIVE     744232222
+        U21        7       LINE+          PASSIVE     PMD Transceiver IC
+
+[00030] LINE_N
+        L2         1                      PASSIVE     744232222
+        U21        6       LINE-          PASSIVE     PMD Transceiver IC
+
+[00029] LIN.TX
+        SB48       2       2              PASSIVE     SB_ON
+        U28        4       TXD            INPUT       IC_TJA1027TK
+
+[00028] LIN.SLPN
+        SB51       1       1              PASSIVE     SB_ON
+        U28        2       SLPN           INPUT       IC_TJA1027TK
+
+[00027] LIN.RX
+        R112       1       1              PASSIVE     Resistor
+        SB49       2       2              PASSIVE     SB_ON
+        U28        1       RXD            OUTPUT      IC_TJA1027TK
+
+[00026] LIN
+        CN21       1       1              PASSIVE     Header 2x1
+        JP6        2       2              PASSIVE     Jumper_Header 3x1
+        U28        6       LIN            I/O         IC_TJA1027TK
+        U29        3                      PASSIVE     DIO_ESDLIN03-1BWY
+
+[00025] L_P
+        C77        1       1              PASSIVE     Capacitor
+        L2         3                      PASSIVE     744232222
+
+[00024] L_N
+        C78        1       1              PASSIVE     Capacitor
+        L2         2                      PASSIVE     744232222
+
+[00023] GND
+        B2         1       1              PASSIVE     SW_BLACK_KSC321JLFS
+        B2         2       2              PASSIVE     SW_BLACK_KSC321JLFS
+        B3         5       5              PASSIVE     SW-PUSH-CMS_KMR2_BLACK
+        C1         1       1              PASSIVE     Capacitor
+        C2         2       2              PASSIVE     Capacitor
+        C3         1       1              PASSIVE     Capacitor
+        C4         1       1              PASSIVE     Capacitor
+        C5         2       2              PASSIVE     Capacitor
+        C6         2       2              PASSIVE     Capacitor
+        C7         1       1              PASSIVE     Capacitor
+        C8         2       2              PASSIVE     Capacitor
+        C9         2       2              PASSIVE     Capacitor
+        C10        2       2              PASSIVE     Capacitor
+        C11        2       2              PASSIVE     Capacitor
+        C12        1       1              PASSIVE     Capacitor
+        C13        2       2              PASSIVE     Capacitor
+        C14        2       2              PASSIVE     Capacitor
+        C15        2       2              PASSIVE     Capacitor
+        C16        2       2              PASSIVE     Capacitor
+        C17        2       2              PASSIVE     Capacitor
+        C18        1       1              PASSIVE     Capacitor
+        C19        1       1              PASSIVE     Capacitor
+        C20        2       2              PASSIVE     Capacitor
+        C21        1       1              PASSIVE     Capacitor
+        C22        1       1              PASSIVE     Capacitor
+        C23        2       2              PASSIVE     Capacitor
+        C24        1       1              PASSIVE     Capacitor
+        C25        2       2              PASSIVE     Capacitor
+        C26        2       2              PASSIVE     Capacitor
+        C27        2       2              PASSIVE     Capacitor
+        C28        2       2              PASSIVE     Capacitor
+        C29        2       2              PASSIVE     Capacitor
+        C30        2       2              PASSIVE     Capacitor
+        C31        2       2              PASSIVE     Capacitor
+        C32        2       2              PASSIVE     Capacitor
+        C33        1       1              PASSIVE     Capacitor
+        C34        1       1              PASSIVE     Capacitor
+        C35        1       1              PASSIVE     Capacitor
+        C36        1       1              PASSIVE     Capacitor
+        C37        1       1              PASSIVE     Capacitor
+        C38        2       2              PASSIVE     Capacitor
+        C39        1       1              PASSIVE     Capacitor
+        C40        1       1              PASSIVE     Capacitor
+        C41        1       1              PASSIVE     Capacitor
+        C42        1       1              PASSIVE     Capacitor
+        C43        1       1              PASSIVE     Capacitor
+        C44        1       1              PASSIVE     Capacitor
+        C45        1       1              PASSIVE     Capacitor
+        C46        1       1              PASSIVE     Capacitor
+        C47        1       1              PASSIVE     Capacitor
+        C48        1       1              PASSIVE     Capacitor
+        C49        1       1              PASSIVE     Capacitor
+        C50        1       1              PASSIVE     Capacitor
+        C51        1       1              PASSIVE     Capacitor
+        C52        1       1              PASSIVE     Capacitor
+        C53        1       1              PASSIVE     Capacitor
+        C54        1       1              PASSIVE     Capacitor
+        C55        1       1              PASSIVE     Capacitor
+        C56        1       1              PASSIVE     Capacitor
+        C59        2       2              PASSIVE     Capacitor
+        C60        1       1              PASSIVE     Capacitor
+        C61        1       1              PASSIVE     Capacitor
+        C62        2       2              PASSIVE     Capacitor
+        C63        1       1              PASSIVE     Capacitor
+        C64        1       1              PASSIVE     Capacitor
+        C65        1       1              PASSIVE     Capacitor
+        C66        1       1              PASSIVE     Capacitor
+        C67        1       1              PASSIVE     Capacitor
+        C68        1       1              PASSIVE     Capacitor
+        C69        1       1              PASSIVE     Capacitor
+        C70        1       1              PASSIVE     Capacitor
+        C71        1       1              PASSIVE     Capacitor
+        C72        1       1              PASSIVE     Capacitor
+        C73        1       1              PASSIVE     Capacitor
+        C74        1       1              PASSIVE     Capacitor
+        C75        1       1              PASSIVE     Capacitor
+        C79        1       1              PASSIVE     Capacitor
+        C80        2       2              PASSIVE     Capacitor
+        C81        1       1              PASSIVE     Capacitor
+        C82        1       1              PASSIVE     Capacitor
+        C83        2       2              PASSIVE     Capacitor
+        C84        2       2              PASSIVE     Capacitor
+        C85        2       2              PASSIVE     Capacitor
+        C86        1       1              PASSIVE     Capacitor
+        C87        2       2              PASSIVE     Capacitor
+        C88        1       1              PASSIVE     Capacitor
+        CN1        A1      GND1           PASSIVE     USB_TYPE_C_Receptacle
+        CN1        A12     GND2           PASSIVE     USB_TYPE_C_Receptacle
+        CN1        B1      GND3           PASSIVE     USB_TYPE_C_Receptacle
+        CN1        B12     GND4           PASSIVE     USB_TYPE_C_Receptacle
+        CN1        SH1     Shield1        PASSIVE     USB_TYPE_C_Receptacle
+        CN1        SH2     Shield2        PASSIVE     USB_TYPE_C_Receptacle
+        CN1        SH3     Shield3        PASSIVE     USB_TYPE_C_Receptacle
+        CN1        SH4     Shield4        PASSIVE     USB_TYPE_C_Receptacle
+        CN2        1       COMMON         PASSIVE     Jumper_Header 2x1
+        CN2        2       NO             PASSIVE     Jumper_Header 2x1
+        CN3        1       COMMON         PASSIVE     Jumper_Header 2x1
+        CN3        2       NO             PASSIVE     Jumper_Header 2x1
+        CN4        3       3              PASSIVE     Header 10x2
+        CN4        5       5              PASSIVE     Header 10x2
+        CN4        9       9              PASSIVE     Header 10x2
+        CN4        15      15             PASSIVE     Header 10x2
+        CN4        17      17             PASSIVE     Header 10x2
+        CN4        19      19             PASSIVE     Header 10x2
+        CN5        7       7              PASSIVE     Socket 10x1
+        CN6        6       6              PASSIVE     Socket 8x1
+        CN6        7       7              PASSIVE     Socket 8x1
+        CN7        8       8              PASSIVE     Header 19x2
+        CN7        19      19             PASSIVE     Header 19x2
+        CN7        20      20             PASSIVE     Header 19x2
+        CN7        22      22             PASSIVE     Header 19x2
+        CN10       9       9              PASSIVE     Header 19x2
+        CN10       20      20             PASSIVE     Header 19x2
+        CN11       11      11             PASSIVE     Header 16x2
+        CN11       22      22             PASSIVE     Header 16x2
+        CN12       1       1              PASSIVE     Header 16x2
+        CN12       16      16             PASSIVE     Header 16x2
+        CN12       25      25             PASSIVE     Header 16x2
+        CN13       A1      GND1           PASSIVE     USB_TYPE_C_Receptacle
+        CN13       A12     GND2           PASSIVE     USB_TYPE_C_Receptacle
+        CN13       B1      GND3           PASSIVE     USB_TYPE_C_Receptacle
+        CN13       B12     GND4           PASSIVE     USB_TYPE_C_Receptacle
+        CN13       SH1     Shield1        PASSIVE     USB_TYPE_C_Receptacle
+        CN13       SH2     Shield2        PASSIVE     USB_TYPE_C_Receptacle
+        CN13       SH3     Shield3        PASSIVE     USB_TYPE_C_Receptacle
+        CN13       SH4     Shield4        PASSIVE     USB_TYPE_C_Receptacle
+        CN15       1       COMMON         PASSIVE     Jumper_Header 2x1
+        CN15       2       NO             PASSIVE     Jumper_Header 2x1
+        CN16       1       COMMON         PASSIVE     Jumper_Header 2x1
+        CN16       2       NO             PASSIVE     Jumper_Header 2x1
+        CN17       3       3              PASSIVE     Header 4x1
+        CN19       1       GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       7       GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       23      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       24      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       29      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       30      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       33      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       36      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       39      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       44      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       45      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       50      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       51      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       57      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       63      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       69      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       70      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       75      GND            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       S1      S1             PASSIVE     M2-Generic_Socket-KeyA
+        CN19       S2      S2             PASSIVE     M2-Generic_Socket-KeyA
+        HW6        1       1              PASSIVE     M2_POSITION_HOLE
+        JP3        2       NO             PASSIVE     Jumper_Header 2x1
+        LD4        3       RED_cathode    PASSIVE     LED_BICOLOR
+        LD6        3       RED_cathode    PASSIVE     LED_BICOLOR
+        LD7        2                      PASSIVE     LED_green
+        Q1         2       S              PASSIVE     MOSFET_N-CHANNEL
+        Q2         2       S              PASSIVE     MOSFET_N-CHANNEL
+        Q3         2       S              PASSIVE     MOSFET_N-CHANNEL
+        Q4         2       S              PASSIVE     MOSFET_N-CHANNEL
+        R5         2       2              PASSIVE     Resistor
+        R8         2       2              PASSIVE     Resistor
+        R14        2       2              PASSIVE     Resistor
+        R21        1       1              PASSIVE     Resistor
+        R22        1       1              PASSIVE     Resistor
+        R26        2       2              PASSIVE     Resistor
+        R31        2       2              PASSIVE     Resistor
+        R34        1       1              PASSIVE     Resistor
+        R35        2       2              PASSIVE     Resistor
+        R45        1       1              PASSIVE     Resistor
+        R46        1       1              PASSIVE     Resistor
+        R47        1       1              PASSIVE     Resistor
+        R52        1       1              PASSIVE     Resistor
+        R71        2       2              PASSIVE     Resistor
+        R80        2       2              PASSIVE     Resistor
+        R89        1       1              PASSIVE     Resistor
+        R90        2       2              PASSIVE     Resistor
+        R94        1       1              PASSIVE     Resistor
+        R95        1       1              PASSIVE     Resistor
+        R96        1       1              PASSIVE     Resistor
+        R97        1       1              PASSIVE     Resistor
+        R98        1       1              PASSIVE     Resistor
+        R102       1       1              PASSIVE     Resistor
+        R103       1       1              PASSIVE     Resistor
+        R104       1       1              PASSIVE     Resistor
+        R109       2       2              PASSIVE     Resistor
+        SB22       1       1              PASSIVE     SB_ON
+        SB40       2       2              PASSIVE     SB_ON
+        SB41       2       2              PASSIVE     SB_ON
+        U1         16      VSS            PASSIVE     STM32C5A3ZGT6
+        U1         38      VSS            PASSIVE     STM32C5A3ZGT6
+        U1         51      VSS            PASSIVE     STM32C5A3ZGT6
+        U1         61      VSS            PASSIVE     STM32C5A3ZGT6
+        U1         71      VSS            PASSIVE     STM32C5A3ZGT6
+        U1         83      VSS            PASSIVE     STM32C5A3ZGT6
+        U1         94      VSS            PASSIVE     STM32C5A3ZGT6
+        U1         107     VSS            PASSIVE     STM32C5A3ZGT6
+        U1         120     VSS            PASSIVE     STM32C5A3ZGT6
+        U1         130     VSS            PASSIVE     STM32C5A3ZGT6
+        U1         143     VSS            PASSIVE     STM32C5A3ZGT6
+        U2         D5      VSS            PASSIVE     STLINK-V3EC
+        U2         D6      BOOT0          PASSIVE     STLINK-V3EC
+        U2         D7      VSS            PASSIVE     STLINK-V3EC
+        U2         D8      VSS            PASSIVE     STLINK-V3EC
+        U2         D9      VSS            PASSIVE     STLINK-V3EC
+        U2         F2      VSS            PASSIVE     STLINK-V3EC
+        U2         F6      VSS            PASSIVE     STLINK-V3EC
+        U2         F7      VSS            PASSIVE     STLINK-V3EC
+        U2         F8      VSS            PASSIVE     STLINK-V3EC
+        U2         F9      VSS            PASSIVE     STLINK-V3EC
+        U2         F10     VSS            PASSIVE     STLINK-V3EC
+        U2         F12     VSS            PASSIVE     STLINK-V3EC
+        U2         G2      VSS            PASSIVE     STLINK-V3EC
+        U2         G6      VSS            PASSIVE     STLINK-V3EC
+        U2         G7      VSS            PASSIVE     STLINK-V3EC
+        U2         G8      VSS            PASSIVE     STLINK-V3EC
+        U2         G9      VSS            PASSIVE     STLINK-V3EC
+        U2         G10     VSS            PASSIVE     STLINK-V3EC
+        U2         G12     VSS            PASSIVE     STLINK-V3EC
+        U2         H6      VSS            PASSIVE     STLINK-V3EC
+        U2         H7      VSS            PASSIVE     STLINK-V3EC
+        U2         H8      VSS            PASSIVE     STLINK-V3EC
+        U2         H9      VSS            PASSIVE     STLINK-V3EC
+        U2         H10     VSS            PASSIVE     STLINK-V3EC
+        U2         H12     VSS            PASSIVE     STLINK-V3EC
+        U2         J6      VSS            PASSIVE     STLINK-V3EC
+        U2         J7      VSS            PASSIVE     STLINK-V3EC
+        U2         J8      VSS            PASSIVE     STLINK-V3EC
+        U2         J9      VSS            PASSIVE     STLINK-V3EC
+        U2         J10     VSS            PASSIVE     STLINK-V3EC
+        U2         K6      VSS            PASSIVE     STLINK-V3EC
+        U2         K7      VSS            PASSIVE     STLINK-V3EC
+        U2         K8      VSS            PASSIVE     STLINK-V3EC
+        U2         K9      VSS            PASSIVE     STLINK-V3EC
+        U2         K10     VSS            PASSIVE     STLINK-V3EC
+        U2         L4      BYPASS-REG     PASSIVE     STLINK-V3EC
+        U2         M1      VSSA           PASSIVE     STLINK-V3EC
+        U2         M8      VSS            PASSIVE     STLINK-V3EC
+        U2         M9      VSS            PASSIVE     STLINK-V3EC
+        U2         N1      VREF-          PASSIVE     STLINK-V3EC
+        U3         3       GND            PASSIVE     ECMF2-40A100N6
+        U3         4       GND            PASSIVE     ECMF2-40A100N6
+        U4         2       GND            PASSIVE     ESD-TRANSIL
+        U6         2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U7         8       GND            PASSIVE     TPS259535DSG
+        U7         9       EP             PASSIVE     TPS259535DSG
+        U8         2       GND            PASSIVE     STMPS2151STR
+        U9         2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U11        2       GND            PASSIVE     ST730M33R
+        U12        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U13        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U14        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U15        2       GND            PASSIVE     IC_LD39100PUx
+        U15        EP      GND            PASSIVE     IC_LD39100PUx
+        U16        1       Gnd            PASSIVE     LD1117S50TR
+        U17        EP      VSS_EP         PASSIVE     LAN8742A-CZ-TR
+        U18        2       GND            PASSIVE     USBLC6-4SC6
+        U20        4       GND            PASSIVE     STEF05SGR
+        U21        5       GND            PASSIVE     PMD Transceiver IC
+        U22        3       GND            PASSIVE     ECMF2-40A100N6
+        U22        4       GND            PASSIVE     ECMF2-40A100N6
+        U23        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U24        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U25        2       GND            PASSIVE     ESD-TRANSIL
+        U26        2       VSS            POWER       MCP2562FD
+        U27        3                      PASSIVE     ESD-TRANSIL-DUAL-BIDIR
+        U28        5       GND            POWER       IC_TJA1027TK
+        U28        9       EP             POWER       IC_TJA1027TK
+        U29        1                      PASSIVE     DIO_ESDLIN03-1BWY
+        U30        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U31        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U32        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U33        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U34        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U35        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U36        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U37        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        U38        2       GND            PASSIVE     ESD-TRANSIL-BIDIR
+        X1         2       2              PASSIVE     XTAL_4_PINS
+        X1         4       4              PASSIVE     XTAL_4_PINS
+        X3         2       2              PASSIVE     XTAL_4_PINS
+        X3         4       4              PASSIVE     XTAL_4_PINS
+        X4         2       2              PASSIVE     XTAL_4_PINS
+        X4         4       4              PASSIVE     XTAL_4_PINS
+
+[00022] FDCAN.TX
+        SB47       2       2              PASSIVE     SB_ON
+        U26        1       TXD            INPUT       MCP2562FD
+
+[00021] FDCAN.STBY
+        R109       1       1              PASSIVE     Resistor
+        SB50       2       2              PASSIVE     SB_ON
+        U26        8       STBY           INPUT       MCP2562FD
+
+[00020] FDCAN.RX
+        SB46       2       2              PASSIVE     SB_ON
+        U26        4       RXD            OUTPUT      MCP2562FD
+
+[00019] DBGIN.VCP_TX
+        R16        2       2              PASSIVE     Resistor
+        SB11       2       2              PASSIVE     SB_ON
+        U1         36      PA2            PASSIVE     STM32C5A3ZGT6
+
+[00018] DBGIN.VCP_RX
+        R20        2       2              PASSIVE     Resistor
+        SB12       2       2              PASSIVE     SB_ON
+        U1         37      PA3            PASSIVE     STM32C5A3ZGT6
+
+[00017] DBGIN.SWO
+        CN4        6       6              PASSIVE     Header 10x2
+        R24        2       2              PASSIVE     Resistor
+        SB16       1       1              PASSIVE     SB_ON
+        U1         133     (JTDO/TRACESWO)PASSIVE     STM32C5A3ZGT6
+        U32        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00016] DBGIN.SWDIO
+        CN4        2       2              PASSIVE     Header 10x2
+        R41        2       2              PASSIVE     Resistor
+        SB13       1       1              PASSIVE     SB_ON
+        U1         105     PA13(JTMS/SWDIOPASSIVE     STM32C5A3ZGT6
+        U30        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00015] DBGIN.SWCLK
+        CN4        4       4              PASSIVE     Header 10x2
+        R15        2       2              PASSIVE     Resistor
+        SB14       1       1              PASSIVE     SB_ON
+        U1         109     PA14(JTCK/SWCLKPASSIVE     STM32C5A3ZGT6
+        U31        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00014] DBGIN.MCO
+        C3         2       2              PASSIVE     Capacitor
+        R7         2       2              PASSIVE     Resistor
+        SB5        2       2              PASSIVE     SB_ON
+        TP1        1       1              PASSIVE     Test Point
+
+[00013] DBGIN.JTDI
+        CN4        8       8              PASSIVE     Header 10x2
+        R40        2       2              PASSIVE     Resistor
+        R53        1       1              PASSIVE     Resistor
+        SB15       1       1              PASSIVE     SB_ON
+        U33        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00012] CAN_P
+        CN20       1       1              PASSIVE     Header 2x1
+        JP2        2       NO             PASSIVE     Jumper_Header 2x1
+        U26        7       CANH           I/O         MCP2562FD
+        U27        1                      PASSIVE     ESD-TRANSIL-DUAL-BIDIR
+
+[00011] CAN_N
+        CN20       2       2              PASSIVE     Header 2x1
+        R110       1       1              PASSIVE     Resistor
+        U26        6       CANL           I/O         MCP2562FD
+        U27        2                      PASSIVE     ESD-TRANSIL-DUAL-BIDIR
+
+[00010] BOOT0
+        B3         1       1              PASSIVE     SW-PUSH-CMS_KMR2_BLACK
+        B3         3       3              PASSIVE     SW-PUSH-CMS_KMR2_BLACK
+        CN7        7       7              PASSIVE     Header 19x2
+        R45        2       2              PASSIVE     Resistor
+        U1         138     BOOT0-PH2      PASSIVE     STM32C5A3ZGT6
+        U12        1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+
+[00009] AGND
+        C57        1       1              PASSIVE     Capacitor
+        C58        1       1              PASSIVE     Capacitor
+        CN10       32      32             PASSIVE     Header 19x2
+        SB22       2       2              PASSIVE     SB_ON
+        U1         31      VREF-          PASSIVE     STM32C5A3ZGT6
+
+[00008] 5V_VIN
+        C41        2       2              PASSIVE     Capacitor
+        JP1        3       3              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+        R50        2       2              PASSIVE     Resistor
+        TP8        1       1              PASSIVE     Test_Point_PTH_1mm_2mm
+        U16        2       Vout           PASSIVE     LD1117S50TR
+        U16        4       Tab            PASSIVE     LD1117S50TR
+
+[00007] 5V_USB_SNK
+        JP1        7       7              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+        R87        2       2              PASSIVE     Resistor
+        R101       2       2              PASSIVE     Resistor
+        R105       2       2              PASSIVE     Resistor
+        U20        5       VOUT1          PASSIVE     STEF05SGR
+        U20        6       VOUT2          PASSIVE     STEF05SGR
+
+[00006] 5V_STLK
+        C21        2       2              PASSIVE     Capacitor
+        C22        2       2              PASSIVE     Capacitor
+        CN10       8       8              PASSIVE     Header 19x2
+        JP1        1       1              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+        R38        1       1              PASSIVE     Resistor
+        U7         5       OUT            PASSIVE     TPS259535DSG
+        U7         6       QOD            PASSIVE     TPS259535DSG
+        U8         1       OUT            PASSIVE     STMPS2151STR
+
+[00005] 5V_EXT
+        CN7        6       6              PASSIVE     Header 19x2
+        JP1        5       5              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+
+[00004] 5V
+        C39        2       2              PASSIVE     Capacitor
+        C40        2       2              PASSIVE     Capacitor
+        C83        1       1              PASSIVE     Capacitor
+        CN6        5       5              PASSIVE     Socket 8x1
+        CN7        18      18             PASSIVE     Header 19x2
+        D2         1       A              PASSIVE     SCHOTTKY_1A_2K
+        JP1        2       2              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+        JP1        4       4              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+        JP1        6       6              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+        JP1        8       8              PASSIVE     Jumper_Header 4x2 Fitted 1-2
+        JP4        1       1              PASSIVE     Jumper_Header 3x1
+        R25        2       2              PASSIVE     Resistor
+        R44        2       2              PASSIVE     Resistor
+        SB52       1       1              PASSIVE     SB_ON
+        U15        1       EN             PASSIVE     IC_LD39100PUx
+        U15        6       VIN            PASSIVE     IC_LD39100PUx
+        U26        3       VDD            POWER       MCP2562FD
+
+[00003] 3V3_STLK
+        C5         1       1              PASSIVE     Capacitor
+        C6         1       1              PASSIVE     Capacitor
+        C8         1       1              PASSIVE     Capacitor
+        C9         1       1              PASSIVE     Capacitor
+        C13        1       1              PASSIVE     Capacitor
+        C14        1       1              PASSIVE     Capacitor
+        C15        1       1              PASSIVE     Capacitor
+        C16        1       1              PASSIVE     Capacitor
+        C17        1       1              PASSIVE     Capacitor
+        C20        1       1              PASSIVE     Capacitor
+        C23        1       1              PASSIVE     Capacitor
+        C25        1       1              PASSIVE     Capacitor
+        C26        1       1              PASSIVE     Capacitor
+        C28        1       1              PASSIVE     Capacitor
+        C29        1       1              PASSIVE     Capacitor
+        C30        1       1              PASSIVE     Capacitor
+        C31        1       1              PASSIVE     Capacitor
+        C35        2       2              PASSIVE     Capacitor
+        CN17       1       1              PASSIVE     Header 4x1
+        LD4        4       Green_anode    PASSIVE     LED_BICOLOR
+        LD6        4       Green_anode    PASSIVE     LED_BICOLOR
+        R23        1       1              PASSIVE     Resistor
+        R29        2       2              PASSIVE     Resistor
+        R33        2       2              PASSIVE     Resistor
+        U2         C1      VBAT           PASSIVE     STLINK-V3EC
+        U2         C5      VDD            PASSIVE     STLINK-V3EC
+        U2         C6      PDR_ON         PASSIVE     STLINK-V3EC
+        U2         C7      VDD            PASSIVE     STLINK-V3EC
+        U2         C8      VDD            PASSIVE     STLINK-V3EC
+        U2         C9      VDD            PASSIVE     STLINK-V3EC
+        U2         F3      VDD            PASSIVE     STLINK-V3EC
+        U2         G3      VDD            PASSIVE     STLINK-V3EC
+        U2         G13     VDD            PASSIVE     STLINK-V3EC
+        U2         H13     VDD            PASSIVE     STLINK-V3EC
+        U2         J12     VDD            PASSIVE     STLINK-V3EC
+        U2         J13     VDD            PASSIVE     STLINK-V3EC
+        U2         K4      VDD            PASSIVE     STLINK-V3EC
+        U2         N8      VDD            PASSIVE     STLINK-V3EC
+        U2         N9      VDD            PASSIVE     STLINK-V3EC
+        U2         N10     VDD            PASSIVE     STLINK-V3EC
+        U2         P1      VREF+          PASSIVE     STLINK-V3EC
+        U2         R1      VDDA           PASSIVE     STLINK-V3EC
+        U11        1       VOUT           PASSIVE     ST730M33R
+
+[00002] 3V3_SPE
+        C73        2       2              PASSIVE     Capacitor
+        SB34       2       2              PASSIVE     SB_ON
+        U21        2       VIO            PASSIVE     PMD Transceiver IC
+        U21        8       VCC            PASSIVE     PMD Transceiver IC
+
+[00001] 3V3
+        B1         3       3              PASSIVE     SW_BLUE_KSC721JLFS
+        B1         4       4              PASSIVE     SW_BLUE_KSC721JLFS
+        B3         2       2              PASSIVE     SW-PUSH-CMS_KMR2_BLACK
+        B3         4       4              PASSIVE     SW-PUSH-CMS_KMR2_BLACK
+        C63        2       2              PASSIVE     Capacitor
+        C82        2       2              PASSIVE     Capacitor
+        C84        1       1              PASSIVE     Capacitor
+        CN4        1       1              PASSIVE     Header 10x2
+        CN6        2       2              PASSIVE     Socket 8x1
+        CN6        4       4              PASSIVE     Socket 8x1
+        CN7        5       5              PASSIVE     Header 19x2
+        CN7        12      12             PASSIVE     Header 19x2
+        CN7        16      16             PASSIVE     Header 19x2
+        CN19       2       3V3            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       4       3V3            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       64      VDDIO_SPI_I2C  PASSIVE     M2-Generic_Socket-KeyA
+        CN19       72      3V3            PASSIVE     M2-Generic_Socket-KeyA
+        CN19       74      3V3            PASSIVE     M2-Generic_Socket-KeyA
+        JP5        1       COMMON         PASSIVE     Jumper_Header 2x1
+        L1         1       1              PASSIVE     BEAD
+        LNK1       1       1              PASSIVE     link_200
+        Q2         1       G              PASSIVE     MOSFET_N-CHANNEL
+        Q3         1       G              PASSIVE     MOSFET_N-CHANNEL
+        R17        2       2              PASSIVE     Resistor
+        R18        2       2              PASSIVE     Resistor
+        R19        2       2              PASSIVE     Resistor
+        R68        2       2              PASSIVE     Resistor
+        R69        2       2              PASSIVE     Resistor
+        R72        2       2              PASSIVE     Resistor
+        R75        2       2              PASSIVE     Resistor
+        R77        2       2              PASSIVE     Resistor
+        R89        2       2              PASSIVE     Resistor
+        R90        1       1              PASSIVE     Resistor
+        R108       2       2              PASSIVE     Resistor
+        R112       2       2              PASSIVE     Resistor
+        R115       1       1              PASSIVE     Resistor
+        SB34       1       1              PASSIVE     SB_ON
+        SB53       1       1              PASSIVE     SB_ON
+        TP7        1       1              PASSIVE     Test_Point_PTH_1mm_2mm
+        U9         1       IO1            PASSIVE     ESD-TRANSIL-BIDIR
+        U17        9       VDDIO          PASSIVE     LAN8742A-CZ-TR
+        U26        5       VIO            POWER       MCP2562FD
+

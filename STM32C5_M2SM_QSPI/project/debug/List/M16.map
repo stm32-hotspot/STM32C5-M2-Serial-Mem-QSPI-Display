@@ -1,0 +1,1156 @@
+###############################################################################
+#
+# IAR ELF Linker V9.60.3.422/W64 for ARM                  17/Mar/2026  08:55:39
+# Copyright 2007-2024 IAR Systems AB.
+#
+#    Output file  =  C:\C5_1M\M16\M16_ewarm\project\debug\Exe\M16.out
+#    Map file     =  C:\C5_1M\M16\M16_ewarm\project\debug\List\M16.map
+#    Command line =
+#        -f C:\C5_1M\M16\M16_ewarm\project\debug\Exe\M16.out.rsp
+#        (C:\C5_1M\M16\M16_ewarm\project\debug\Obj\HW_Boards_10961981907116147370.dir\BoardSet.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir\commons.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir\I2C_MasterIO.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir\io_pin.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir\LEDs.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir\M24256D.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir\M2SM_EEP_PNP.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir\M2SM_QSPI_DISPLAY.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\UserCode_17333214090342647262.dir\main.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\HW_Boards_10961981907116147370.dir\MB2310.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir\morpho_boot.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_4432538364089314290.dir\mx_cortex_mpu.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_4432538364089314290.dir\mx_cortex_nvic.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_4432538364089314290.dir\mx_icache.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_4432538364089314290.dir\mx_rcc.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_4432538364089314290.dir\mx_system.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir\pfifo.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir\push_button.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir\SerialMem.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\STM32C5A3ZGT6_5063545064766296028.dir\startup_stm32c5a3xx.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir\STM32C5_1M_LQFP144.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_dlyb_core.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_cortex.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_flash.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_flash_itf.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_gpio.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_icache.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_pwr.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_rcc.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_tim.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir\stm32c5xx_hal_xspi.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\STM32C5A3ZGT6_5063545064766296028.dir\system_stm32c5xx.o
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir\u8fifo.o
+#        --no_out_extension -o C:\C5_1M\M16\M16_ewarm\project\debug\Exe\M16.out
+#        --map C:\C5_1M\M16\M16_ewarm\project\debug\List\M16.map --config
+#        C:\C5_1M\M16\M16_ewarm\project/user_modifiable/Device/STM32C5A3ZGT6/stm32c5a3xg_flash.icf
+#        --entry __iar_program_start --inline --vfe --text_out locale
+#        --cpu=Cortex-M33.no_se --fpu=VFPv5_sp) --dependencies=n
+#        C:\C5_1M\M16\M16_ewarm\project\debug\Exe\M16.out.iar_deps
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at start of [from 0x800'0000 to 0x80f'ffff] { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x80f'ffff] { ro };
+define block HEAP with size = 512, alignment = 8 { };
+define block CSTACK with size = 1K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2003'ffff] {
+          rw, block HEAP, block CSTACK };
+initialize by copy { rw };
+
+  Section            Kind         Address  Alignment      Size  Object
+  -------            ----         -------  ---------      ----  ------
+"A0":                                                    0x1cc
+  .intvec            const     0x800'0000          4     0x1cc  startup_stm32c5a3xx.o [4]
+                             - 0x800'01cc                0x1cc
+
+"P1":                                                   0x750b
+  .rodata            const     0x800'01cc          4    0x2790  STM32C5_1M_LQFP144.o [2]
+  .rodata            const     0x800'295c          4     0xbe0  M2SM_QSPI_DISPLAY.o [3]
+  .text              ro code   0x800'353c          4     0x864  stm32c5xx_hal_tim.o [7]
+  .text              ro code   0x800'3da0          4     0x65e  stm32c5xx_hal_xspi.o [7]
+  .text              ro code   0x800'43fe          2      0x7e  lz77_init_single.o [10]
+  .text              ro code   0x800'447c          4     0x4d6  stm32c5xx_hal_rcc.o [7]
+  .text              ro code   0x800'4952          2       0x2  startup_stm32c5a3xx.o [4]
+  .text              ro code   0x800'4954          4     0x102  stm32c5xx_dlyb_core.o [7]
+  .text              ro code   0x800'4a58          4       0xc  stm32c5xx_hal.o [7]
+  .text              ro code   0x800'4a64          4     0x4e8  M2SM_QSPI_DISPLAY.o [3]
+  .text              ro code   0x800'4f4c          4      0x56  ABImemcpy_unaligned.o [10]
+  .text              ro code   0x800'4fa4          4     0x474  SerialMem.o [3]
+  .text              ro code   0x800'5418          4     0x28c  commons.o [2]
+  .text              ro code   0x800'56a4          4      0x66  ABImemset.o [10]
+  .text              ro code   0x800'570c          4      0x30  stm32c5xx_hal.o [7]
+  .text              ro code   0x800'573c          4      0xd0  BoardSet.o [1]
+  .text              ro code   0x800'580c          4     0x450  LEDs.o [3]
+  .text              ro code   0x800'5c5c          4      0x84  push_button.o [3]
+  .text              ro code   0x800'5ce0          4     0x104  MB2310.o [1]
+  .text              ro code   0x800'5de4          4     0x358  I2C_MasterIO.o [2]
+  .text              ro code   0x800'613c          4     0x47c  io_pin.o [2]
+  .text              ro code   0x800'65b8          4     0x176  morpho_boot.o [2]
+  .text              ro code   0x800'6730          4     0x2f4  stm32c5xx_hal_cortex.o [7]
+  .rodata            const     0x800'6a24          4     0x240  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'6c64          4      0xcc  LEDs.o [3]
+  .text              ro code   0x800'6d30          4      0xb4  mx_rcc.o [6]
+  .text              ro code   0x800'6de4          4      0x44  stm32c5xx_hal_flash_itf.o [7]
+  .text              ro code   0x800'6e28          4      0x74  stm32c5xx_hal.o [7]
+  .text              ro code   0x800'6e9c          4      0x50  stm32c5xx_hal.o [7]
+  .text              ro code   0x800'6eec          2      0xac  mx_system.o [6]
+  .text              ro code   0x800'6f98          4      0x54  mx_cortex_mpu.o [6]
+  .text              ro code   0x800'6fec          4      0x40  mx_cortex_nvic.o [6]
+  .text              ro code   0x800'702c          4      0x28  mx_icache.o [6]
+  .text              ro code   0x800'7054          2      0x44  stm32c5xx_hal_icache.o [7]
+  .text              ro code   0x800'7098          4      0x18  stm32c5xx_hal.o [7]
+  .rodata            const     0x800'70b0          4      0x3c  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'70ec          4      0x3c  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7128          4      0x3c  M2SM_QSPI_DISPLAY.o [3]
+  .text              ro code   0x800'7164          2      0x38  zero_init3.o [10]
+  .rodata            const     0x800'719c          4      0x2c  stm32c5xx_hal_tim.o [7]
+  .text              ro code   0x800'71c8          4      0x2c  system_stm32c5xx.o [4]
+  .text              ro code   0x800'71f4          4      0x28  data_init.o [10]
+  .text              ro code   0x800'721c          4      0x24  startup_stm32c5a3xx.o [4]
+  .text              ro code   0x800'7240          4      0x1c  cstartup_M.o [10]
+  .text              ro code   0x800'725c          4      0x22  fpinit_M.o [9]
+  .text              ro code   0x800'7280          4      0x1e  cmain.o [10]
+  .text              ro code   0x800'729e          2      0x1e  main.o [5]
+  .text              ro code   0x800'72bc          2       0x4  exit.o [8]
+  .text              ro code   0x800'72c0          4       0xa  cexit.o [10]
+  .text              ro code   0x800'72cc          4       0xc  XXexit.o [10]
+  .iar.init_table    const     0x800'72d8          4      0x20  - Linker created -
+  .rodata            const     0x800'72f8          4      0x1c  I2C_MasterIO.o [2]
+  .rodata            const     0x800'7314          4      0x1c  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7330          4      0x18  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7348          4      0x14  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'735c          4      0x14  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7370          4      0x14  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7384          4      0x10  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7394          4      0x10  STM32C5_1M_LQFP144.o [2]
+  .rodata            const     0x800'73a4          4      0x10  system_stm32c5xx.o [4]
+  .rodata            const     0x800'73b4          4       0xc  LEDs.o [3]
+  .rodata            const     0x800'73c0          4       0xc  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'73cc          4       0xc  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'73d8          4       0xc  stm32c5xx_hal_tim.o [7]
+  .rodata            const     0x800'73e4          4       0xc  stm32c5xx_hal_tim.o [7]
+  .rodata            const     0x800'73f0          4       0xc  stm32c5xx_hal_tim.o [7]
+  .rodata            const     0x800'73fc          4       0xc  stm32c5xx_hal_tim.o [7]
+  .rodata            const     0x800'7408          4       0x8  LEDs.o [3]
+  .rodata            const     0x800'7410          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7418          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7420          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7428          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7430          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7438          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7440          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7448          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7450          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7458          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7460          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7468          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7470          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7478          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7480          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7488          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7490          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'7498          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74a0          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74a8          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74b0          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74b8          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74c0          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74c8          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74d0          4       0x8  MB2310.o [1]
+  .rodata            const     0x800'74d8          4       0x8  morpho_boot.o [2]
+  .rodata            const     0x800'74e0          4       0x8  morpho_boot.o [2]
+  .rodata            const     0x800'74e8          4       0x8  stm32c5xx_hal_tim.o [7]
+  .text              ro code   0x800'74f0          2       0x8  startup_stm32c5a3xx.o [4]
+  .text              ro code   0x800'74f8          2       0x2  startup_stm32c5a3xx.o [4]
+  .rodata            const     0x800'74fc          4       0x4  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7500          4       0x4  M2SM_QSPI_DISPLAY.o [3]
+  .rodata            const     0x800'7504          4       0x4  STM32C5_1M_LQFP144.o [2]
+  .rodata            const     0x800'7508                  0x0  zero_init3.o [10]
+  .rodata            const     0x800'7508                  0x0  lz77_init_single.o [10]
+  Initializer bytes  const     0x800'7508                0x1cf  <for P2-1>
+                             - 0x800'76d7               0x750b
+
+"P2", part 1 of 3:                                       0x36b
+  P2-1                        0x2000'0000                0x36b  <Init block>
+    .data            inited   0x2000'0000          4       0x4  BoardSet.o [1]
+    .data            inited   0x2000'0004          4       0x4  BoardSet.o [1]
+    .data            inited   0x2000'0008          4       0x4  commons.o [2]
+    .data            inited   0x2000'000c          4      0x78  LEDs.o [3]
+    .data            inited   0x2000'0084          4      0x10  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0094          4      0x10  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'00a4          4     0x110  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'01b4          4      0x68  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'021c          4       0x4  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0220          4      0x10  MB2310.o [1]
+    .data            inited   0x2000'0230          4      0x10  MB2310.o [1]
+    .data            inited   0x2000'0240          4       0xc  MB2310.o [1]
+    .data            inited   0x2000'024c          4      0x78  MB2310.o [1]
+    .data            inited   0x2000'02c4          4      0x20  STM32C5_1M_LQFP144.o [2]
+    .data            inited   0x2000'02e4          4       0x4  stm32c5xx_hal.o [7]
+    .data            inited   0x2000'02e8          4       0x4  system_stm32c5xx.o [4]
+    .data            inited   0x2000'02ec          2       0x2  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02ee                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02ef                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f0                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f1                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f2                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f3                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f4                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f5                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f6                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f7                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f8                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02f9                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02fa                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02fb                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02fc                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02fd                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02fe                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'02ff                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0300                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0301                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0302                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0303                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0304                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0305                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0306                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0307                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0308                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0309                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'030a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'030b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'030c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'030d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'030e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'030f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0310                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0311                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0312                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0313                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0314                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0315                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0316                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0317                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0318                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0319                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'031a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'031b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'031c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'031d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'031e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'031f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0320                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0321                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0322                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0323                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0324                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0325                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0326                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0327                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0328                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0329                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'032a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'032b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'032c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'032d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'032e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'032f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0330                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0331                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0332                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0333                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0334                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0335                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0336                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0337                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0338                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0339                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'033a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'033b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'033c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'033d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'033e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'033f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0340                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0341                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0342                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0343                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0344                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0345                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0346                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0347                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0348                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0349                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'034a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'034b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'034c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'034d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'034e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'034f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0350                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0351                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0352                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0353                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0354                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0355                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0356                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0357                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0358                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0359                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'035a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'035b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'035c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'035d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'035e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'035f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0360                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0361                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0362                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0363                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0364                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0365                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0366                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0367                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0368                  0x1  M2SM_QSPI_DISPLAY.o [3]
+    .data            inited   0x2000'0369                  0x1  MB2310.o [1]
+    .data            inited   0x2000'036a                  0x1  stm32c5xx_hal.o [7]
+                            - 0x2000'036b                0x36b
+
+"P2", part 2 of 3:                                    0x1'27d4
+  .bss               zero     0x2000'036c          4  0x1'0e00  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'116c          4    0x1000  SerialMem.o [3]
+  .bss               zero     0x2001'216c          4     0x870  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'29dc          4      0x40  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2a1c          4      0x34  LEDs.o [3]
+  .bss               zero     0x2001'2a50          4      0x28  MB2310.o [1]
+  .bss               zero     0x2001'2a78          4      0x28  MB2310.o [1]
+  .bss               zero     0x2001'2aa0          4      0x24  SerialMem.o [3]
+  .bss               zero     0x2001'2ac4          4      0x14  SerialMem.o [3]
+  .bss               zero     0x2001'2ad8          4       0x8  mx_icache.o [6]
+  .bss               zero     0x2001'2ae0          4       0x4  commons.o [2]
+  .bss               zero     0x2001'2ae4          4       0x4  commons.o [2]
+  .bss               zero     0x2001'2ae8          4       0x4  SerialMem.o [3]
+  .bss               zero     0x2001'2aec          4       0x4  SerialMem.o [3]
+  .bss               zero     0x2001'2af0          4       0x4  SerialMem.o [3]
+  .bss               zero     0x2001'2af4          4       0x4  stm32c5xx_hal.o [7]
+  .bss               zero     0x2001'2af8                  0x1  commons.o [2]
+  .bss               zero     0x2001'2af9                  0x1  commons.o [2]
+  .bss               zero     0x2001'2afa                  0x1  commons.o [2]
+  .bss               zero     0x2001'2afb                  0x1  commons.o [2]
+  .bss               zero     0x2001'2afc                  0x1  commons.o [2]
+  .bss               zero     0x2001'2afd                  0x1  I2C_MasterIO.o [2]
+  .bss               zero     0x2001'2afe                  0x1  LEDs.o [3]
+  .bss               zero     0x2001'2aff                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b00                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b01                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b02                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b03                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b04                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b05                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b06                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b07                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b08                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b09                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b0a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b0b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b0c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b0d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b0e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b0f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b10                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b11                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b12                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b13                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b14                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b15                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b16                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b17                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b18                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b19                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b1a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b1b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b1c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b1d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b1e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b1f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b20                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b21                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b22                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b23                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b24                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b25                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b26                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b27                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b28                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b29                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b2a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b2b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b2c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b2d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b2e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b2f                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b30                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b31                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b32                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b33                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b34                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b35                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b36                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b37                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b38                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b39                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b3a                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b3b                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b3c                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b3d                  0x1  M2SM_QSPI_DISPLAY.o [3]
+  .bss               zero     0x2001'2b3e                  0x1  M2SM_QSPI_DISPLAY.o [3]
+                            - 0x2001'2b3f             0x1'27d3
+
+"P2", part 3 of 3:                                       0x400
+  CSTACK                      0x2001'2b40          8     0x400  <Block>
+    CSTACK           uninit   0x2001'2b40                0x400  <Block tail>
+                            - 0x2001'2f40                0x400
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+   0x800'76d7   0x80f'ffff  0xf'8929
+  0x2000'036b  0x2000'036b       0x1
+  0x2001'2f40  0x2003'ffff  0x2'd0c0
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x1'27d3:
+          0x2000'036c  0x1'27d3
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x1cf (52% of destination):
+           0x800'7508     0x1cf
+    1 destination range, total size 0x36b:
+          0x2000'0000     0x36b
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                     ro code  ro data  rw data
+    ------                     -------  -------  -------
+command line/config:
+    ----------------------------------------------------
+    Total:
+
+C:\C5_1M\M16\M16_ewarm\project\debug\Obj\HW_Boards_10961981907116147370.dir: [1]
+    BoardSet.o                     208        4        8
+    MB2310.o                       260      288      245
+    ----------------------------------------------------
+    Total:                         468      292      253
+
+C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir: [2]
+    I2C_MasterIO.o                 856       28        1
+    STM32C5_1M_LQFP144.o                 10'165       32
+    commons.o                      652        2       17
+    io_pin.o                     1'148
+    morpho_boot.o                  374       16
+    ----------------------------------------------------
+    Total:                       3'030   10'211       50
+
+C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir: [3]
+    LEDs.o                       1'104      287      173
+    M2SM_QSPI_DISPLAY.o          1'256    4'240   71'945
+    SerialMem.o                  1'140             4'164
+    push_button.o                  132
+    ----------------------------------------------------
+    Total:                       3'632    4'527   76'282
+
+C:\C5_1M\M16\M16_ewarm\project\debug\Obj\STM32C5A3ZGT6_5063545064766296028.dir: [4]
+    startup_stm32c5a3xx.o           48      460
+    system_stm32c5xx.o              44       18        4
+    ----------------------------------------------------
+    Total:                          92      478        4
+
+C:\C5_1M\M16\M16_ewarm\project\debug\Obj\UserCode_17333214090342647262.dir: [5]
+    main.o                          30
+    ----------------------------------------------------
+    Total:                          30
+
+C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_4432538364089314290.dir: [6]
+    mx_cortex_mpu.o                 84
+    mx_cortex_nvic.o                64
+    mx_icache.o                     40                 8
+    mx_rcc.o                       180
+    mx_system.o                    172
+    ----------------------------------------------------
+    Total:                         540                 8
+
+C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir: [7]
+    stm32c5xx_dlyb_core.o          258
+    stm32c5xx_hal.o                280        3        9
+    stm32c5xx_hal_cortex.o         756
+    stm32c5xx_hal_flash_itf.o       68
+    stm32c5xx_hal_icache.o          68
+    stm32c5xx_hal_rcc.o          1'238
+    stm32c5xx_hal_tim.o          2'148      100
+    stm32c5xx_hal_xspi.o         1'630
+    ----------------------------------------------------
+    Total:                       6'446      103        9
+
+dl7M_tlf.a: [8]
+    exit.o                           4
+    ----------------------------------------------------
+    Total:                           4
+
+m7M_tls.a: [9]
+    fpinit_M.o                      34
+    ----------------------------------------------------
+    Total:                          34
+
+rt7M_tl.a: [10]
+    ABImemcpy_unaligned.o           86
+    ABImemset.o                    102
+    XXexit.o                        12
+    cexit.o                         10
+    cmain.o                         30
+    cstartup_M.o                    28
+    data_init.o                     40
+    lz77_init_single.o             126
+    zero_init3.o                    56
+    ----------------------------------------------------
+    Total:                         490
+
+    Gaps                            12        2
+    Linker created                           32    1'024
+--------------------------------------------------------
+    Grand Total:                14'778   15'645   77'630
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address      Size  Type      Object
+-----                       -------      ----  ----      ------
+.iar.init_table$$Base    0x800'72d8             --   Gb  - Linker created -
+.iar.init_table$$Limit   0x800'72f8             --   Gb  - Linker created -
+?main                    0x800'7281            Code  Gb  cmain.o [10]
+ADC1_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+ADC2_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+ADC3_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+AES_IRQHandler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+AHBPrescTable            0x800'73a4      0x10  Data  Gb  system_stm32c5xx.o [4]
+ARM_MPU_Disable          0x800'67f5      0x26  Code  Lc  stm32c5xx_hal_cortex.o [7]
+ARM_MPU_Enable           0x800'67d1      0x24  Code  Lc  stm32c5xx_hal_cortex.o [7]
+ARM_MPU_SetMemAttr       0x800'685d      0x18  Code  Lc  stm32c5xx_hal_cortex.o [7]
+ARM_MPU_SetMemAttrEx     0x800'681b      0x42  Code  Lc  stm32c5xx_hal_cortex.o [7]
+ARM_MPU_SetRegion        0x800'687d      0x18  Code  Lc  stm32c5xx_hal_cortex.o [7]
+ARM_MPU_SetRegionEx      0x800'6875       0x8  Code  Lc  stm32c5xx_hal_cortex.o [7]
+App_100ms_Flag          0x2001'2afb       0x1  Data  Gb  commons.o [2]
+App_10ms_Flag           0x2001'2af9       0x1  Data  Gb  commons.o [2]
+App_1ms_Counter         0x2001'2ae0       0x4  Data  Gb  commons.o [2]
+App_1ms_ISR              0x800'561b      0x56  Code  Gb  commons.o [2]
+App_1sec_Counter        0x2001'2ae4       0x4  Data  Gb  commons.o [2]
+App_1sec_Flag           0x2001'2afc       0x1  Data  Gb  commons.o [2]
+App_50ms_Flag           0x2001'2afa       0x1  Data  Gb  commons.o [2]
+App_5ms_Flag            0x2001'2af8       0x1  Data  Gb  commons.o [2]
+App_Init                 0x800'54d7      0xaa  Code  Gb  commons.o [2]
+App_Polling              0x800'5581      0x9a  Code  Gb  commons.o [2]
+BoardBlinkTimedLED       0x800'5a21      0x4c  Code  Gb  LEDs.o [3]
+BoardDimLED              0x800'5895      0x8c  Code  Gb  LEDs.o [3]
+BoardDimTimedLED         0x800'59e3      0x3e  Code  Gb  LEDs.o [3]
+BoardLEDsDisabled       0x2001'2afe       0x1  Data  Lc  LEDs.o [3]
+Board_I2C_MasterIO_Init
+                         0x800'574f      0x44  Code  Gb  BoardSet.o [1]
+Board_I2C_MasterIO_Test
+                         0x800'5793      0x54  Code  Gb  BoardSet.o [1]
+Board_IO_Init            0x800'5ce1      0xaa  Code  Gb  MB2310.o [1]
+Board_Init               0x800'573d      0x12  Code  Gb  BoardSet.o [1]
+Board_Signal_Init        0x800'5d8b       0xa  Code  Gb  MB2310.o [1]
+BootButton              0x2000'0230      0x10  Data  Gb  MB2310.o [1]
+BootButtonPin            0x800'74b8       0x8  Data  Gb  MB2310.o [1]
+BusFault_Handler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+CNT_Delay_cy             0x800'544b      0x16  Code  Gb  commons.o [2]
+CNT_Delay_us             0x800'5461      0x20  Code  Gb  commons.o [2]
+CNT_GetTimeCy            0x800'5443       0x8  Code  Gb  commons.o [2]
+CNT_Init                 0x800'5427      0x1c  Code  Gb  commons.o [2]
+COMP1_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+CORDIC_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+CRS_IRQHandler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+CSTACK$$Base            0x2001'2b40            Data  Gb  - Linker created -
+CSTACK$$Limit           0x2001'2f40            Data  Gb  - Linker created -
+CopyFromToByteSize       0x800'54a5      0x1c  Code  Gb  commons.o [2]
+DAC1_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+DLYB_CalculateMaxOutputClockPhase
+                         0x800'49c9      0x2c  Code  Gb  stm32c5xx_dlyb_core.o [7]
+DLYB_ConfigureUnitDelay
+                         0x800'4955      0x74  Code  Gb  stm32c5xx_dlyb_core.o [7]
+DLYB_Disable             0x800'3ddd       0xa  Code  Lc  stm32c5xx_hal_xspi.o [7]
+DLYB_Enable              0x800'3dd3       0xa  Code  Lc  stm32c5xx_hal_xspi.o [7]
+DLYB_GetConfig           0x800'4a45      0x12  Code  Gb  stm32c5xx_dlyb_core.o [7]
+DLYB_GetOutputClockPhase
+                         0x800'4a11       0x8  Code  Gb  stm32c5xx_dlyb_core.o [7]
+DLYB_IsEnabled           0x800'3de7       0xa  Code  Lc  stm32c5xx_hal_xspi.o [7]
+DLYB_SetConfig           0x800'4a19      0x24  Code  Gb  stm32c5xx_dlyb_core.o [7]
+DLYB_SetOutputClockPhase
+                         0x800'49f5      0x1c  Code  Gb  stm32c5xx_dlyb_core.o [7]
+DS_Pins                  0x800'01cc    0x2790  Data  Gb  STM32C5_1M_LQFP144.o [2]
+DS_PinsCount             0x800'7504       0x4  Data  Gb  STM32C5_1M_LQFP144.o [2]
+DWT_CYCCNT              0x2000'0008       0x4  Data  Gb  commons.o [2]
+DataBufferFill           0x800'500d      0x22  Code  Gb  SerialMem.o [3]
+DataSegment             0x2001'116c    0x1000  Data  Gb  SerialMem.o [3]
+DebugMon_Handler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+Default_IRQHandler       0x800'74f1       0x8  Code  Gb  startup_stm32c5a3xx.o [4]
+Default_IRQHandler_Hook
+                         0x800'74f9       0x2  Code  Wk  startup_stm32c5a3xx.o [4]
+ETH1_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+ETH1_WKUP_IRQHandler     0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI0_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI10_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI11_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI12_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI13_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI14_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI15_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI1_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI2_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI3_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI4_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI5_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI6_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI7_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI8_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+EXTI9_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+ErrorRecovery            0x800'5f23      0x38  Code  Lc  I2C_MasterIO.o [2]
+Error_Handler            0x800'500b       0x2  Code  Gb  SerialMem.o [3]
+FDCAN1_IT0_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+FDCAN1_IT1_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+FDCAN2_IT0_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+FDCAN2_IT1_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+FLASH_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+FPU_IRQHandler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+FillByteToByteSize       0x800'54c1      0x16  Code  Gb  commons.o [2]
+Frame64                 0x2000'036c  0x1'0e00  Data  Gb  M2SM_QSPI_DISPLAY.o [3]
+GenerateStart            0x800'5f5b      0x84  Code  Lc  I2C_MasterIO.o [2]
+GenerateStop             0x800'6091      0x48  Code  Lc  I2C_MasterIO.o [2]
+HAL_CORTEX_MPU_Disable   0x800'6991       0x8  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_MPU_Enable    0x800'697b      0x16  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_MPU_EnableRegion
+                         0x800'69df      0x14  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_MPU_SetCacheMemAttr
+                         0x800'6999      0x16  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_MPU_SetConfigRegion
+                         0x800'69af      0x30  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_NVIC_SetPriority
+                         0x800'6901      0x24  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_NVIC_SetPriorityGrouping
+                         0x800'68f3       0xe  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_SYSTICK_IRQHandler
+                         0x800'6973       0x8  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_SYSTICK_SetClkSource
+                         0x800'6965       0xe  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_CORTEX_SYSTICK_SetFreq
+                         0x800'6925      0x40  Code  Gb  stm32c5xx_hal_cortex.o [7]
+HAL_Delay                0x800'570d      0x30  Code  Wk  stm32c5xx_hal.o [7]
+HAL_FLASH_ITF_SetLatency
+                         0x800'6dfd      0x16  Code  Gb  stm32c5xx_hal_flash_itf.o [7]
+HAL_FLASH_ITF_SetProgrammingDelay
+                         0x800'6e13      0x16  Code  Gb  stm32c5xx_hal_flash_itf.o [7]
+HAL_GetTick              0x800'4a59       0xc  Code  Wk  stm32c5xx_hal.o [7]
+HAL_ICACHE_Init          0x800'7067      0x10  Code  Gb  stm32c5xx_hal_icache.o [7]
+HAL_ICACHE_Start         0x800'7077      0x22  Code  Gb  stm32c5xx_hal_icache.o [7]
+HAL_IncTick              0x800'7099      0x18  Code  Wk  stm32c5xx_hal.o [7]
+HAL_Init                 0x800'6e3d      0x2e  Code  Gb  stm32c5xx_hal.o [7]
+HAL_InitTick             0x800'6e9d      0x50  Code  Wk  stm32c5xx_hal.o [7]
+HAL_RCC_GPIOA_EnableClock
+                         0x800'6165       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GPIOB_EnableClock
+                         0x800'616f       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GPIOC_EnableClock
+                         0x800'6179       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GPIOD_EnableClock
+                         0x800'6183       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GPIOE_EnableClock
+                         0x800'618d       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GPIOF_EnableClock
+                         0x800'6197       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GPIOG_EnableClock
+                         0x800'61a1       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GPIOH_EnableClock
+                         0x800'61ab       0xa  Code  Lc  io_pin.o [2]
+HAL_RCC_GetHCLKFreq      0x800'4739      0x18  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_GetPSIClockFreq
+                         0x800'46a5      0x68  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_GetSYSCLKFreq    0x800'470d      0x2c  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_GetSYSCLKSource
+                         0x800'4679       0xc  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_GetSysTickExternalClkFreq
+                         0x800'4825      0x2e  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_HSE_Enable       0x800'45af      0x22  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_PSIS_Enable      0x800'45d1      0x14  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_PSI_GetConfig    0x800'4623      0x1c  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_PSI_SetConfig    0x800'45ed      0x36  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_SetBusClockConfig
+                         0x800'4685      0x20  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_SetSYSCLKSource
+                         0x800'463f      0x3a  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_TIM12_EnableClock
+                         0x800'35c9       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM15_EnableClock
+                         0x800'35eb       0xc  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM16_EnableClock
+                         0x800'35f7       0xc  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM17_EnableClock
+                         0x800'3603       0xc  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM1_EnableClock
+                         0x800'35d3       0xc  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM2_EnableClock
+                         0x800'358d       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM3_EnableClock
+                         0x800'3597       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM4_EnableClock
+                         0x800'35a1       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM5_EnableClock
+                         0x800'35ab       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM6_EnableClock
+                         0x800'35b5       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM7_EnableClock
+                         0x800'35bf       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_TIM8_EnableClock
+                         0x800'35df       0xc  Code  Lc  stm32c5xx_hal_tim.o [7]
+HAL_RCC_XSPI1_EnableClock
+                         0x800'4feb       0xc  Code  Lc  SerialMem.o [3]
+HAL_RCC_XSPI1_EnableClock
+                         0x800'3dc7       0xc  Code  Lc  stm32c5xx_hal_xspi.o [7]
+HAL_RCC_XSPI1_GetKernelClkFreq
+                         0x800'47bd      0x60  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_XSPI1_Reset      0x800'4ff7      0x14  Code  Lc  SerialMem.o [3]
+HAL_RCC_XSPI1_SetKernelClkSource
+                         0x800'4765      0x12  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_RCC_XSPI_GetKernelClkFreq
+                         0x800'47a5      0x18  Code  Gb  stm32c5xx_hal_rcc.o [7]
+HAL_TIM_EnableUpdateGeneration
+                         0x800'3ba5      0x10  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_TIM_Init             0x800'39ed      0xd2  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_TIM_OC_SetConfigChannel
+                         0x800'3c71      0xa4  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_TIM_OC_SetConfigCompareUnit
+                         0x800'3c33      0x30  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_TIM_OC_StartChannel
+                         0x800'3d15      0x54  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_TIM_SetConfig        0x800'3abf      0xe6  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_TIM_SetUpdateSource
+                         0x800'3bb5      0x16  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_TIM_Start            0x800'3bcb      0x68  Code  Gb  stm32c5xx_hal_tim.o [7]
+HAL_UpdateCoreClock      0x800'6e6b      0x18  Code  Gb  stm32c5xx_hal.o [7]
+HAL_XSPI_ClearFlag       0x800'3e0f       0x6  Code  Lc  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_DLYB_CalculateMaxClockPhase
+                         0x800'4199      0x74  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_DLYB_Enable     0x800'420d      0x10  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_DLYB_GetConfigDelay
+                         0x800'4185      0x14  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_DLYB_SetConfigDelay
+                         0x800'411d      0x68  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_EnableIT        0x800'3df1       0xc  Code  Lc  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_GetClockFreq    0x800'4111       0xc  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_Init            0x800'3e15      0x24  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_IsActiveFlag    0x800'3dfd      0x12  Code  Lc  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_Receive         0x800'404d      0xc4  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_SendRegularCmd
+                         0x800'3f9b      0x26  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_SetConfig       0x800'3e39      0xfe  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_SetFifoThreshold
+                         0x800'3f37      0x1c  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_SetMemorySelection
+                         0x800'3f85      0x16  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_SetPrescaler    0x800'3f53      0x32  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HAL_XSPI_Transmit        0x800'3fc1      0x8c  Code  Gb  stm32c5xx_hal_xspi.o [7]
+HASH_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+HardFault_Handler        0x800'4953       0x2  Code  Wk  startup_stm32c5a3xx.o [4]
+I2C1_ERR_IRQHandler      0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+I2C1_EV_IRQHandler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+I2C2_ERR_IRQHandler      0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+I2C2_EV_IRQHandler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+I2C_MasterIO_CNT_AutoTune
+                         0x800'5de5      0x84  Code  Gb  I2C_MasterIO.o [2]
+I2C_MasterIO_ConfigHW    0x800'5e89      0x38  Code  Gb  I2C_MasterIO.o [2]
+I2C_MasterIO_ConfigTimings
+                         0x800'5ec1      0x32  Code  Gb  I2C_MasterIO.o [2]
+I2C_MasterIO_FindNextSlaveByAddress
+                         0x800'610d      0x30  Code  Gb  I2C_MasterIO.o [2]
+I2C_MasterIO_Init        0x800'5e69      0x20  Code  Gb  I2C_MasterIO.o [2]
+I2C_MasterIO_IsSlavePresent
+                         0x800'60ff       0xe  Code  Gb  I2C_MasterIO.o [2]
+I2C_MasterIO_IsSlavePresentByAddress
+                         0x800'60d9      0x26  Code  Gb  I2C_MasterIO.o [2]
+I3C1_ERR_IRQHandler      0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+I3C1_EV_IRQHandler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+ICACHE_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+IO_AddPinToFastPortPins
+                         0x800'61cd      0x3c  Code  Gb  io_pin.o [2]
+IO_FastPinGet            0x800'64e3      0x14  Code  Gb  io_pin.o [2]
+IO_FastPinSetHigh        0x800'64bb      0x14  Code  Gb  io_pin.o [2]
+IO_FastPinSetLow         0x800'64cf      0x14  Code  Gb  io_pin.o [2]
+IO_GPIOx                0x2000'02c4      0x20  Data  Gb  STM32C5_1M_LQFP144.o [2]
+IO_PinGet                0x800'6457      0x1c  Code  Gb  io_pin.o [2]
+IO_PinInit               0x800'6209     0x24e  Code  Gb  io_pin.o [2]
+IO_PinSetHigh            0x800'6473      0x24  Code  Gb  io_pin.o [2]
+IO_PinSetLow             0x800'6497      0x24  Code  Gb  io_pin.o [2]
+IWDG_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LCD_BL_EN                0x800'74a0       0x8  Data  Gb  MB2310.o [1]
+LED1_AsPWM               0x800'74c0       0x8  Data  Gb  MB2310.o [1]
+LED2_AsPWM               0x800'74c8       0x8  Data  Gb  MB2310.o [1]
+LED3_AsPWM               0x800'74d0       0x8  Data  Gb  MB2310.o [1]
+LED_COUNT               0x2000'0369       0x1  Data  Gb  MB2310.o [1]
+LEDsSetDutyCycle         0x800'5921      0x46  Code  Gb  LEDs.o [3]
+LL_AHB2_GRP1_EnableClock
+                         0x800'613d      0x28  Code  Lc  io_pin.o [2]
+LL_AHB4_GRP1_EnableClock
+                         0x800'4fa5      0x26  Code  Lc  SerialMem.o [3]
+LL_AHB4_GRP1_EnableClock
+                         0x800'3da1      0x26  Code  Lc  stm32c5xx_hal_xspi.o [7]
+LL_AHB4_GRP1_ForceReset
+                         0x800'4fcb      0x10  Code  Lc  SerialMem.o [3]
+LL_AHB4_GRP1_ReleaseReset
+                         0x800'4fdb      0x10  Code  Lc  SerialMem.o [3]
+LL_APB1_GRP1_EnableClock
+                         0x800'353d      0x28  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_APB2_GRP1_EnableClock
+                         0x800'3565      0x28  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_FLASH_EnablePrefetch
+                         0x800'6e33       0xa  Code  Lc  stm32c5xx_hal.o [7]
+LL_FLASH_SetLatency      0x800'6de5       0xc  Code  Lc  stm32c5xx_hal_flash_itf.o [7]
+LL_FLASH_SetProgrammingDelay
+                         0x800'6df1       0xc  Code  Lc  stm32c5xx_hal_flash_itf.o [7]
+LL_GPIO_IsInputPinSet    0x800'61b5      0x10  Code  Lc  io_pin.o [2]
+LL_GPIO_ResetOutputPin   0x800'61c9       0x4  Code  Lc  io_pin.o [2]
+LL_GPIO_SetOutputPin     0x800'61c5       0x4  Code  Lc  io_pin.o [2]
+LL_ICACHE_Enable         0x800'7055       0xa  Code  Lc  stm32c5xx_hal_icache.o [7]
+LL_ICACHE_EnableIT       0x800'705f       0x8  Code  Lc  stm32c5xx_hal_icache.o [7]
+LL_RCC_ConfigBusClock    0x800'457f      0x12  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_ConfigPSI         0x800'44db      0x1a  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_GetAHBPrescaler   0x800'6e29       0xa  Code  Lc  stm32c5xx_hal.o [7]
+LL_RCC_GetAHBPrescaler   0x800'4567       0xc  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_GetConfigPSI      0x800'44f5      0x26  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_GetSysClkSource   0x800'455b       0xc  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_GetSystickClockSource
+                         0x800'4573       0xc  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_GetXSPIClockSource
+                         0x800'45a1       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_HSE_ConfigBypass
+                         0x800'4537      0x14  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_HSE_Enable        0x800'451b       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_HSE_IsReady       0x800'4529       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_HSIK_GetDivider   0x800'448b       0xc  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_HSIK_IsReady      0x800'447d       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_PSIDIV3_IsReady   0x800'44b3       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_PSIK_GetDivider   0x800'44cf       0xc  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_PSIK_IsReady      0x800'44c1       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_PSIS_Enable       0x800'4497       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_PSIS_IsReady      0x800'44a5       0xe  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_SetSysClkSource   0x800'454b      0x10  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_RCC_SetXSPIClockSource
+                         0x800'4591      0x10  Code  Lc  stm32c5xx_hal_rcc.o [7]
+LL_TIM_CC_EnableChannel
+                         0x800'364f       0x8  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_EnableAllOutputs
+                         0x800'3947       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_EnableCounter     0x800'360f       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_EnableUpdateEvent
+                         0x800'3619       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_GenerateEvent_UPDATE
+                         0x800'3959       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_GetSlaveMode      0x800'392f       0xa  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_GetUpdateSource   0x800'362f       0x8  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OC_SetBreakMode   0x800'3869      0x7a  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OC_SetCompareValue
+                         0x800'580d      0x28  Code  Lc  LEDs.o [3]
+LL_TIM_OC_SetCompareValue
+                         0x800'38e3      0x28  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OC_SetIdleState   0x800'3761      0x7e  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OC_SetMode        0x800'3657      0x8e  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OC_SetOverrideState
+                         0x800'37df      0x78  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OC_SetPolarity    0x800'36e5      0x7c  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OFFSET_TAB_CCMRx
+                         0x800'73d8       0xc  Data  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_OFFSET_TAB_CCRx   0x800'7408       0x8  Data  Lc  LEDs.o [3]
+LL_TIM_OFFSET_TAB_CCRx   0x800'74e8       0x8  Data  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SHIFT_TAB_CCxP    0x800'73f0       0xc  Data  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SHIFT_TAB_OCxx    0x800'73e4       0xc  Data  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SHIFT_TAB_OISx    0x800'73fc       0xc  Data  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SetAutoReload     0x800'3647       0x4  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SetClockSource    0x800'3921       0xe  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SetCounterMode    0x800'3637       0xc  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SetPrescaler      0x800'3643       0x4  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SetRepetitionCounter
+                         0x800'364b       0x4  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SetTriggerInput   0x800'3939       0xe  Code  Lc  stm32c5xx_hal_tim.o [7]
+LL_TIM_SetUpdateSource   0x800'3623       0xc  Code  Lc  stm32c5xx_hal_tim.o [7]
+LPDMA1_CH0_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA1_CH1_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA1_CH2_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA1_CH3_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA1_CH4_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA1_CH5_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA1_CH6_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA1_CH7_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH0_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH1_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH2_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH3_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH4_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH5_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH6_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPDMA2_CH7_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPTIM1_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+LPUART1_IRQHandler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+M2SM                    0x2000'01b4      0x68  Data  Gb  M2SM_QSPI_DISPLAY.o [3]
+MX25LM5145G_Test         0x800'4c27      0xe8  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+MX_NOR_SetMode           0x800'4a65      0x56  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+Maxbps                  0x2000'0004       0x4  Data  Gb  BoardSet.o [1]
+MemManage_Handler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+MinDelay_ms              0x800'548d      0x18  Code  Gb  commons.o [2]
+MinDelay_us              0x800'5481       0xc  Code  Gb  commons.o [2]
+Minbps                  0x2000'0000       0x4  Data  Gb  BoardSet.o [1]
+MorphoArePinsShort       0x800'65b9     0x108  Code  Gb  morpho_boot.o [2]
+MorphoBootEvaluate       0x800'66c9      0x66  Code  Gb  morpho_boot.o [2]
+NMI_Handler              0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+NOPs                     0x800'5419       0xe  Code  Gb  commons.o [2]
+NVIC_EncodePriority      0x800'6791      0x40  Code  Lc  stm32c5xx_hal_cortex.o [7]
+OCTOSPI1_Freq           0x2001'2af0       0x4  Data  Gb  SerialMem.o [3]
+PKA_IRQHandler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+PWR_PVD_IRQHandler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+PendSV_Handler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+PercentToDuty            0x800'6c64      0xcc  Data  Gb  LEDs.o [3]
+PinSignal2PPP            0x800'656d      0x34  Code  Gb  io_pin.o [2]
+Pix_Black                0x800'74fc       0x4  Data  Gb  M2SM_QSPI_DISPLAY.o [3]
+Pix_Write                0x800'7500       0x4  Data  Gb  M2SM_QSPI_DISPLAY.o [3]
+PushButtonEvaluate       0x800'5c5d      0x5a  Code  Gb  push_button.o [3]
+PushButtons             0x2000'0240       0xc  Data  Gb  MB2310.o [1]
+PushButtons_50ms         0x800'5cb7      0x22  Code  Gb  push_button.o [3]
+QD_CMD                   0x800'4abb      0x52  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QD_DISP_ON               0x800'4bd1       0xe  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QD_DemoScreen            0x800'4e6b      0x4e  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QD_DemoScreen::fb       0x2001'216c     0x870  Data  Lc  M2SM_QSPI_DISPLAY.o [3]
+QD_RAM_RD                0x800'4bf7      0x18  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QD_RAM_WR                0x800'4bdf      0x18  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QD_RAM_WRC               0x800'4c0f      0x18  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QD_RD                    0x800'4b6f      0x62  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QD_WR                    0x800'4b0d      0x62  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+QSPI_CLK                 0x800'7458       0x8  Data  Gb  MB2310.o [1]
+QSPI_DQS                 0x800'7480       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO0                 0x800'7430       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO1                 0x800'7438       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO2                 0x800'7440       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO3                 0x800'7448       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO4                 0x800'7460       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO5                 0x800'7468       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO6                 0x800'7470       0x8  Data  Gb  MB2310.o [1]
+QSPI_IO7                 0x800'7478       0x8  Data  Gb  MB2310.o [1]
+QSPI_LDOEN               0x800'7488       0x8  Data  Gb  MB2310.o [1]
+QSPI_LED1                0x800'7490       0x8  Data  Gb  MB2310.o [1]
+QSPI_LED2                0x800'7498       0x8  Data  Gb  MB2310.o [1]
+QSPI_NCS                 0x800'7450       0x8  Data  Gb  MB2310.o [1]
+QSPI_NCS2                0x800'74a8       0x8  Data  Gb  MB2310.o [1]
+RAMCFG_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+RCC_GetDividerValue      0x800'4889      0xca  Code  Lc  stm32c5xx_hal_rcc.o [7]
+RCC_IRQHandler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+RCC_WaitForTimeout       0x800'4853      0x36  Code  Lc  stm32c5xx_hal_rcc.o [7]
+RNG_IRQHandler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+RTC_IRQHandler           0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+Region$$Table$$Base      0x800'72d8             --   Gb  - Linker created -
+Region$$Table$$Limit     0x800'72f8             --   Gb  - Linker created -
+Reset_Handler            0x800'721d      0x24  Code  Wk  startup_stm32c5a3xx.o [4]
+SAES_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+SCB_EnableFPU            0x800'71cf       0xc  Code  Lc  system_stm32c5xx.o [4]
+SCB_SetVTOR              0x800'71c9       0x6  Code  Lc  system_stm32c5xx.o [4]
+SCL_Arduino              0x800'7418       0x8  Data  Gb  MB2310.o [1]
+SCL_M2SM                 0x800'7428       0x8  Data  Gb  MB2310.o [1]
+SDA_Arduino              0x800'7410       0x8  Data  Gb  MB2310.o [1]
+SDA_M2SM                 0x800'7420       0x8  Data  Gb  MB2310.o [1]
+SM_ConfigInit            0x800'50d9      0x1c  Code  Gb  SerialMem.o [3]
+SM_DoTransactionCMD      0x800'5317      0x1e  Code  Gb  SerialMem.o [3]
+SM_DoTransactionRead     0x800'536b      0x36  Code  Gb  SerialMem.o [3]
+SM_DoTransactionWrite    0x800'5335      0x36  Code  Gb  SerialMem.o [3]
+SM_PresetCommandParameters
+                         0x800'50f5     0x222  Code  Gb  SerialMem.o [3]
+SPI1_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+SPI2_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+SPI3_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+ST                      0x2001'2ac4      0x14  Data  Gb  SerialMem.o [3]
+SVC_Handler              0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+SerialMemGlobalInfo     0x2000'00a4     0x110  Data  Gb  M2SM_QSPI_DISPLAY.o [3]
+SerialMem_init           0x800'502f      0xaa  Code  Gb  SerialMem.o [3]
+SerialMemoryTuneDelay    0x800'53a1      0x58  Code  Gb  SerialMem.o [3]
+SysTick_Enable           0x800'68c9       0xc  Code  Lc  stm32c5xx_hal_cortex.o [7]
+SysTick_EnableIT         0x800'68bd       0xc  Code  Lc  stm32c5xx_hal_cortex.o [7]
+SysTick_GetClkSource     0x800'68b3       0xa  Code  Lc  stm32c5xx_hal_cortex.o [7]
+SysTick_Handler          0x800'6f89      0x10  Code  Gb  mx_system.o [6]
+SysTick_SetClkSource     0x800'6895      0x1e  Code  Lc  stm32c5xx_hal_cortex.o [7]
+SysTick_SetCounter       0x800'68ed       0x6  Code  Lc  stm32c5xx_hal_cortex.o [7]
+SysTick_SetReload        0x800'68d5      0x18  Code  Lc  stm32c5xx_hal_cortex.o [7]
+SystemCoreClock         0x2000'02e8       0x4  Data  Gb  system_stm32c5xx.o [4]
+SystemInit               0x800'71db       0xe  Code  Gb  system_stm32c5xx.o [4]
+TAMP_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM12_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM15_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM16_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM17_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM1_BRK_TERR_IERR_IRQHandler
+                         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM1_CC_IRQHandler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM1_TRGI_COM_DIR_IDX_IRQHandler
+                         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM1_UPD_IRQHandler      0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM2_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM3_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM4_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM5_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM6_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM7_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM8_BRK_TERR_IERR_IRQHandler
+                         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM8_CC_IRQHandler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM8_TRGI_COM_DIR_IDX_IRQHandler
+                         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM8_UPD_IRQHandler      0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+TIM_SetClockSource       0x800'3963      0x8a  Code  Lc  stm32c5xx_hal_tim.o [7]
+TIM_Signal2Channel       0x800'5c0f      0x2a  Code  Gb  LEDs.o [3]
+TestLEDs                 0x800'5a6d      0xc6  Code  Gb  LEDs.o [3]
+TimedLED_10msecTick      0x800'5967      0x7c  Code  Gb  LEDs.o [3]
+TimedLEDs               0x2000'024c      0x78  Data  Gb  MB2310.o [1]
+TimedLEDsInit            0x800'584f      0x46  Code  Gb  LEDs.o [3]
+TransmitByte             0x800'5fdf      0xb2  Code  Lc  I2C_MasterIO.o [2]
+UART4_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+UART5_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+UART7_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+USART1_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+USART2_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+USART3_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+USART6_IRQHandler        0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+USB_DRD_FS_IRQHandler    0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+UsageFault_Handler       0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+UserButton              0x2000'0220      0x10  Data  Gb  MB2310.o [1]
+UserButtonPin            0x800'74b0       0x8  Data  Gb  MB2310.o [1]
+WWDG_IRQHandler          0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+WaitHere                 0x800'5f05      0x1e  Code  Lc  I2C_MasterIO.o [2]
+XSPI1_IRQHandler         0x800'74f1       0x8  Code  Wk  startup_stm32c5a3xx.o [4]
+XSPI_Abort               0x800'43a3      0x5c  Code  Lc  stm32c5xx_hal_xspi.o [7]
+XSPI_SendRegularCmd      0x800'4279     0x12a  Code  Lc  stm32c5xx_hal_xspi.o [7]
+XSPI_WaitFlagStateUntilTimeout
+                         0x800'422d      0x4c  Code  Lc  stm32c5xx_hal_xspi.o [7]
+__NVIC_GetPriorityGrouping
+                         0x800'6753       0xc  Code  Lc  stm32c5xx_hal_cortex.o [7]
+__NVIC_SetPriority       0x800'6761      0x30  Code  Lc  stm32c5xx_hal_cortex.o [7]
+__NVIC_SetPriorityGrouping
+                         0x800'6731      0x22  Code  Lc  stm32c5xx_hal_cortex.o [7]
+__aeabi_memset           0x800'56a5            Code  Gb  ABImemset.o [10]
+__cmain                  0x800'7281            Code  Gb  cmain.o [10]
+__exit                   0x800'72cd            Code  Gb  XXexit.o [10]
+__iar_Memset             0x800'56a5            Code  Gb  ABImemset.o [10]
+__iar_Memset_word        0x800'56ad            Code  Gb  ABImemset.o [10]
+__iar_data_init3         0x800'71f5      0x28  Code  Gb  data_init.o [10]
+__iar_init_vfp           0x800'725d            Code  Gb  fpinit_M.o [9]
+__iar_lz77_init_single3
+                         0x800'43ff      0x7e  Code  Gb  lz77_init_single.o [10]
+__iar_program_start      0x800'7241            Code  Gb  cstartup_M.o [10]
+__iar_unaligned_memcpy4
+                         0x800'4f4d            Code  Gb  ABImemcpy_unaligned.o [10]
+__iar_unaligned_memcpy8
+                         0x800'4f4d            Code  Gb  ABImemcpy_unaligned.o [10]
+__iar_zero_init3         0x800'7165      0x38  Code  Gb  zero_init3.o [10]
+__vector_table           0x800'0000     0x1cc  Data  Gb  startup_stm32c5a3xx.o [4]
+_call_main               0x800'728d            Code  Gb  cmain.o [10]
+_exit                    0x800'72c1            Code  Gb  cexit.o [10]
+dbSignalName2TimerChannel
+                        0x2000'000c      0x78  Data  Gb  LEDs.o [3]
+dlyb_cfg                0x2001'2ae8       0x4  Data  Gb  SerialMem.o [3]
+dlyb_cfg_test           0x2001'2aec       0x4  Data  Gb  SerialMem.o [3]
+draw_char                0x800'4ddb      0x64  Code  Lc  M2SM_QSPI_DISPLAY.o [3]
+draw_string              0x800'4e3f      0x2c  Code  Lc  M2SM_QSPI_DISPLAY.o [3]
+exit                     0x800'72bd       0x4  Code  Gb  exit.o [8]
+find_glyph               0x800'4d0f      0x4c  Code  Lc  M2SM_QSPI_DISPLAY.o [3]
+font5x7_table            0x800'6a24     0x240  Data  Lc  M2SM_QSPI_DISPLAY.o [3]
+gCommand                0x2001'29dc      0x40  Data  Gb  M2SM_QSPI_DISPLAY.o [3]
+gI2C_Arduino            0x2001'2a50      0x28  Data  Gb  MB2310.o [1]
+gI2C_M2SM               0x2001'2a78      0x28  Data  Gb  MB2310.o [1]
+gSlaveSweep             0x2001'2afd       0x1  Data  Gb  I2C_MasterIO.o [2]
+hICACHE                 0x2001'2ad8       0x8  Data  Lc  mx_icache.o [6]
+hTIMx                   0x2001'2a1c      0x34  Data  Gb  LEDs.o [3]
+hal_tim_oc_channel_to_compare_unit
+                         0x800'5835      0x1a  Code  Lc  LEDs.o [3]
+hxspi1                  0x2001'2aa0      0x24  Data  Gb  SerialMem.o [3]
+iDS_Pin_NextMatchBySignal
+                         0x800'6539      0x34  Code  Gb  io_pin.o [2]
+ll_tim_channels          0x800'719c      0x2c  Data  Lc  stm32c5xx_hal_tim.o [7]
+main                     0x800'729f      0x1e  Code  Gb  main.o [5]
+mx_cortex_mpu_init       0x800'6f99      0x50  Code  Gb  mx_cortex_mpu.o [6]
+mx_cortex_nvic_init      0x800'6fed      0x40  Code  Gb  mx_cortex_nvic.o [6]
+mx_icache_gethandle      0x800'7047       0x4  Code  Gb  mx_icache.o [6]
+mx_icache_init           0x800'702d      0x1a  Code  Gb  mx_icache.o [6]
+mx_rcc_init              0x800'6d31      0xae  Code  Gb  mx_rcc.o [6]
+mx_system_init           0x800'6eed      0x9c  Code  Gb  mx_system.o [6]
+mx_timx_init_from_pin    0x800'5b33      0xdc  Code  Gb  LEDs.o [3]
+ospi_test                0x800'5ddd       0x8  Code  Gb  MB2310.o [1]
+pDS_Pin_MatchByPinAndSignal
+                         0x800'64f7      0x42  Code  Gb  io_pin.o [2]
+pGPIO_PinValidMask       0x800'7394      0x10  Data  Gb  STM32C5_1M_LQFP144.o [2]
+pM2SM                   0x2000'021c       0x4  Data  Gb  M2SM_QSPI_DISPLAY.o [3]
+panel_st77916_init       0x800'4eb9      0x42  Code  Gb  M2SM_QSPI_DISPLAY.o [3]
+set_pixel                0x800'4d5b      0x56  Code  Lc  M2SM_QSPI_DISPLAY.o [3]
+string_width             0x800'4db1      0x2a  Code  Lc  M2SM_QSPI_DISPLAY.o [3]
+uwTick                  0x2001'2af4       0x4  Data  Gb  stm32c5xx_hal.o [7]
+uwTickFreq              0x2000'036a       0x1  Data  Gb  stm32c5xx_hal.o [7]
+uwTickPrio              0x2000'02e4       0x4  Data  Gb  stm32c5xx_hal.o [7]
+vendor_specific_init_default
+                         0x800'295c     0xbe0  Data  Lc  M2SM_QSPI_DISPLAY.o [3]
+
+
+[1] = C:\C5_1M\M16\M16_ewarm\project\debug\Obj\HW_Boards_10961981907116147370.dir
+[2] = C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Interconnect_9071646633534455474.dir
+[3] = C:\C5_1M\M16\M16_ewarm\project\debug\Obj\Parts_9574122332141856827.dir
+[4] = C:\C5_1M\M16\M16_ewarm\project\debug\Obj\STM32C5A3ZGT6_5063545064766296028.dir
+[5] = C:\C5_1M\M16\M16_ewarm\project\debug\Obj\UserCode_17333214090342647262.dir
+[6] = C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_4432538364089314290.dir
+[7] = C:\C5_1M\M16\M16_ewarm\project\debug\Obj\hal_8047967989472228730.dir
+[8] = dl7M_tlf.a
+[9] = m7M_tls.a
+[10] = rt7M_tl.a
+
+  14'778 bytes of readonly  code memory
+  15'645 bytes of readonly  data memory
+  77'630 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

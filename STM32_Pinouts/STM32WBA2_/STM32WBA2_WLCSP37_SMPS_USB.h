@@ -1,0 +1,18 @@
+#ifndef _STM32WBA2_WLCSP37_SMPS_USB_h_#define _STM32WBA2_WLCSP37_SMPS_USB_h_#define PACKAGE_SWPIN_COUNT 15 // Number of SW controllable pins for this packagetypedef enum { _xA0,  _xA1,  _xA2,  _xA3,  _xA4,  PA_5,  PA_6,  _xA7,  PA_8,  _xA9,  _xA10, _xA11, PA_12, PA_13, PA_14, PA_15, _xB0,  _xB1,  _xB2,  PB_3,  PB_4,  _xB5,  _xB6,  _xB7,  PB_8,  PB_9,  _xB10, _xB11, _xB12, _xB13, _xB14, PB_15, _xC0,  _xC1,  _xC2,  _xC3,  _xC4,  _xC5,  _xC6,  _xC7,  _xC8,  _xC9,  _xC10, _xC11, _xC12, _xC13, PC_14, PC_15, _xD0,  _xD1,  _xD2,  _xD3,  _xD4,  _xD5,  _xD6,  _xD7,  _xD8,  _xD9,  _xD10, _xD11, _xD12, _xD13, _xD14, _xD15, _xE0,  _xE1,  _xE2,  _xE3,  _xE4,  _xE5,  _xE6,  _xE7,  _xE8,  _xE9,  _xE10, _xE11, _xE12, _xE13, _xE14, _xE15, _xF0,  _xF1,  _xF2,  _xF3,  _xF4,  _xF5,  _xF6,  _xF7,  _xF8,  _xF9,  _xF10, _xF11, _xF12, _xF13, _xF14, _xF15, _xG0,  _xG1,  _xG2,  _xG3,  _xG4,  _xG5,  _xG6,  _xG7,  _xG8,  _xG9,  _xG10, _xG11, _xG12, _xG13, _xG14, _xG15, _xH0,  _xH1,  _xH2,  PH_3,  _xH4,  _xH5,  _xH6,  _xH7,  _xH8,  _xH9,  _xH10, _xH11, _xH12, _xH13, _xH14, _xH15, DIE_PIN_MAX, INTERNAL_VREF, INTERNAL_VTEMP,NO_PINS = -1} PinName_t;// Number of custom signals for this package: 119typedef enum { IO_AF_00, IO_AF_01, IO_AF_02, IO_AF_03, IO_AF_04, IO_AF_05, IO_AF_06, IO_AF_07, IO_AF_08, IO_AF_09, IO_AF_10, IO_AF_11, IO_AF_12, IO_AF_13, IO_AF_14, IO_AF_15, // the following enumeration are the signals which are user accessible, especially the ones going to pinsAF_MAXVAL,ADC4_IN1,ADC4_IN2,ADC4_IN3,ADC4_IN4,ADC4_IN7,ADC4_IN8,ADC4_IN9,AUDIOCLK,CSLEEP,CSTOP,EVENTOUT,I2C1_SCL,I2C1_SDA,I2C1_SMBA,I2C3_SCL,I2C3_SDA,I2C3_SMBA,IR_OUT,JTCK,JTDI,JTDO,JTMS,LPTIM1_CH1,LPTIM1_CH2,LPTIM1_ETR,LPTIM1_IN1,LPTIM1_IN2,LPTIM2_CH1,LPTIM2_CH2,LPTIM2_ETR,LPTIM2_IN1,LPTIM2_IN2,LPUART1_CTS,LPUART1_RTS,LPUART1_RTS_DE,LPUART1_RX,LPUART1_TX,LSCO,MCO,NJTRST,OSC32_IN,OSC32_OUT,PTA_ACTIVE,PTA_GRANT,PTA_PRIORITY,PTA_STATUS,RF_ANTSW0,RF_ANTSW1,RF_ANTSW2,RF_EXTPABYP1,RF_EXTPABYP2,RTC_OUT1,RTC_OUT2,RTC_REFIN,RTC_TS,SAI1_CK1,SAI1_CK2,SAI1_D1,SAI1_D2,SAI1_FS_A,SAI1_MCLK_A,SAI1_SCK_A,SAI1_SD_A,SAI1_SD_B,SPI3_MISO,SPI3_MOSI,SPI3_NSS,SPI3_RDY,SPI3_SCK,SWCLK,SWDIO,TAMP_IN1,TAMP_IN2,TAMP_IN3,TAMP_IN4,TAMP_OUT1,TAMP_OUT2,TAMP_OUT3,TAMP_OUT4,TIM16_BKIN,TIM16_CH1,TIM16_CH1N,TIM17_BKIN,TIM17_CH1,TIM17_CH1N,TIM2_CH1,TIM2_CH2,TIM2_CH3,TIM2_CH4,TIM2_ETR,TRACECLK,TRACED0,TRACED1,TRACED2,TRACED3,TRACESWO,USART1_CK,USART1_CTS,USART1_RTS_DE,USART1_RX,USART1_TX,USB_DM,USB_DP,USB_NOE,USB_SOF,WKUP1,WKUP2,WKUP3,WKUP4,WKUP6,WKUP7,WKUP8,XSPI1_CLK,XSPI1_DQS,XSPI1_IO0,XSPI1_IO1,XSPI1_IO2,XSPI1_IO3,XSPI1_NCS,SIGNAL_MAX,NO_SIGNAL,} STM32_SignalName_t;extern const GPIO_TypeDef* IO_GPIOx[8];
+extern const uint16_t pGPIO_PinValidMask[8];
+
+typedef struct {
+  PinName_t PinName;
+  uint32_t PPP_Base;
+  STM32_SignalName_t SignalName;
+  int8_t AF;
+} DS_Pin_t;
+
+extern const DS_Pin_t DS_Pins[];
+extern const uint32_t DS_PinsCount;
+
+DS_Pin_t * pDS_Pin_MatchByPinAndSignal(PinName_t PinName, STM32_SignalName_t SignalName);
+int32_t iDS_Pin_NextMatchBySignal(STM32_SignalName_t SignalName, int32_t startindex);
+// S.Ma 2023~2026
+
+#endif
